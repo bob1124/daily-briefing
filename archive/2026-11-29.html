@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日市場簡報｜2026/11/29</title>
+<style>
+  :root {
+    --bg: #0e1116;
+    --panel: #161b22;
+    --panel-2: #1c2230;
+    --border: #2a313c;
+    --text: #d8dee9;
+    --text-dim: #8b95a5;
+    --accent: #e8b339;
+    --up: #ff5b5b;      /* 台股慣例：紅漲 */
+    --down: #3dd68c;    /* 綠跌 */
+    --neutral: #8b95a5;
+    --mono: "SFMono-Regular", "Roboto Mono", "Noto Sans Mono", ui-monospace, monospace;
+    --serif: "Noto Serif TC", "Songti TC", serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans TC", -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.65;
+    padding: 2rem 1.2rem 4rem;
+    max-width: 920px;
+    margin: 0 auto;
+    font-size: 15px;
+  }
+  header.brief-head {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 1rem;
+    margin-bottom: 1.8rem;
+  }
+  header.brief-head .kicker {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  header.brief-head h1 {
+    font-family: var(--serif);
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin: 0.2rem 0;
+    letter-spacing: 0.02em;
+  }
+  header.brief-head .date {
+    font-family: var(--mono);
+    color: var(--text-dim);
+    font-size: 0.95rem;
+  }
+  .back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: var(--text-dim);
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+  }
+  .back-link:hover { color: var(--accent); }
+  h2 {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    margin: 2.2rem 0 0.9rem;
+    padding-left: 0.7rem;
+    border-left: 4px solid var(--accent);
+    letter-spacing: 0.02em;
+  }
+  h2 .core-tag {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    background: var(--accent);
+    color: #0e1116;
+    padding: 0.12rem 0.5rem;
+    border-radius: 3px;
+    vertical-align: middle;
+    margin-left: 0.5rem;
+    font-weight: 700;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.5rem 0 1rem;
+    font-size: 0.86rem;
+    background: var(--panel);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  th {
+    background: var(--panel-2);
+    color: var(--text-dim);
+    text-align: left;
+    padding: 0.6rem 0.7rem;
+    font-weight: 600;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.6rem 0.7rem;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+  }
+  td.time, td.num { font-family: var(--mono); white-space: nowrap; }
+  .tag { font-weight: 700; font-family: var(--mono); font-size: 0.8rem; white-space: nowrap; }
+  .tag.up { color: var(--up); }
+  .tag.down { color: var(--down); }
+  .tag.neutral { color: var(--neutral); }
+  .num.up { color: var(--up); }
+  .num.down { color: var(--down); }
+  .index-table td.num, .index-table th:not(:first-child) { text-align: right; }
+  .index-table th:not(:first-child) { padding-right: 0.9rem; }
+  .index-table td.num { padding-right: 0.9rem; }
+  td.pct { font-family: var(--mono); text-align: right; white-space: nowrap; padding-right: 0.9rem; }
+  td.pct.up { color: var(--up); }
+  td.pct.down { color: var(--down); }
+  .law-list { list-style: none; padding: 0; }
+  .law-list li {
+    padding: 0.45rem 0 0.45rem 1.2rem;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .law-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .overview {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.1rem 1.3rem;
+    margin-top: 0.5rem;
+  }
+  .overview .mood { font-family: var(--mono); font-size: 0.95rem; margin-bottom: 0.6rem; }
+  footer.brief-foot {
+    margin-top: 3rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--border);
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    line-height: 1.8;
+  }
+  .src { color: var(--text-dim); font-size: 0.8rem; }
+  a.src-link { color: var(--text-dim); text-decoration: underline dotted; }
+  a.src-link:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+  <a href="../index.html" class="back-link">← 返回歷史總覽</a>
+  <header class="brief-head">
+    <div class="kicker">Daily Market Brief</div>
+    <h1>每日市場簡報</h1>
+    <div class="date">2026/11/29（UTC+8）｜產出時間 2026/11/29 06:30</div>
+  </header>
+
+  <!-- ============ 一、台股焦點 ============ -->
+  <h2>一、台股焦點<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th><th>影響</th><th>受影響族群/標的</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>選前最後交易日 台股收漲156點站回3.93萬 台積電最後一盤1萬張買盤撐盤</td><td class="src"><a class="src-link" href="https://www.nownews.com/news/6896042">NOWnews</a></td><td>加權指數11/27終場收39,308.08點（+156.27／+0.40%），盤中最高39,495.41、最低38,890.53；台積電最後一盤1萬張買盤湧入由黑翻紅、尾盤突襲空頭；成交值6,660.69億元量縮觀望（市場預期：11/28九合一選舉前資金保守布局）。</td><td class="tag up">利多</td><td>大盤、台積電(2330)</td></tr>
+      <tr><td class="time">全日</td><td>櫃買指數開高走低下跌1.4% 中小型股賣壓重</td><td class="src"><a class="src-link" href="https://inews.setn.com/news/1945592">三立新聞</a></td><td>櫃買指數下跌4.07點、跌幅約1.4%，與上市大盤走勢背離；代表中小型股的櫃買指數賣壓明顯、三大法人櫃買市場合計賣超13.31億元（市場預期：資金集中權值股、中小型股選前風險規避）。</td><td class="tag down">利空</td><td>中小型股、櫃買市場</td></tr>
+      <tr><td class="time">全日</td><td>華通低軌衛星題材漲停 週漲20.98%</td><td class="src"><a class="src-link" href="https://tw.stock.yahoo.com/news/%E7%99%BE%E8%90%AC%E9%A1%86%E8%A1%9B%E6%98%9F%E6%95%85%E4%BA%8B%E4%BE%86%E4%BA%86-%E9%80%99%E5%AE%B6-pcb%E5%A4%A7%E5%BB%A0-%E5%91%A8%E6%BC%B2%E9%80%BE20-%E5%A4%96%E8%B3%87%E5%9B%9E%E8%A3%9C-072500025.html">Yahoo股市</a></td><td>華通(2313)亮燈漲停收184.5元（+16.5／+9.82%）成交近4.8萬張，全週大漲20.98%；低軌衛星百萬顆布建題材帶動、外資回補、訂單升溫（市場預期：LEO供應鏈題材續發酵）。</td><td class="tag up">利多</td><td>PCB、低軌衛星（華通2313）</td></tr>
+      <tr><td class="time">全日</td><td>PCB族群分化 南電、景碩走弱 華通一枝獨秀</td><td class="src"><a class="src-link" href="https://inews.setn.com/news/1945735">三立新聞</a></td><td>PCB族群走勢分歧，南電(8046)盤中下跌25元、跌幅3.42%暫報706元，欣興(3037)盤中下跌1元、跌幅0.16%暫報642元；載板三雄臉綠陷苦戰，僅華通憑衛星題材扛大旗衝漲停（市場預期：PCB題材分化、資金集中特定題材股）。</td><td class="tag neutral">中性</td><td>PCB（南電、欣興、景碩）</td></tr>
+      <tr><td class="time">盤後</td><td>外資連10日賣超296億 累計賣超5,004.71億元</td><td class="src"><a class="src-link" href="https://money.udn.com/money/story/5607/9905969">經濟日報</a></td><td>外資及陸資賣超296.28億元連續第10個交易日賣超、累計賣超5,004.71億元；金額較前日491億再度收斂、但連續性賣壓仍為近年罕見；投信買超85.19億元、自營商小幅賣超1.95億元（市場預期：選舉與美股分化下外資偏保守）。</td><td class="tag down">利空</td><td>三大法人籌碼</td></tr>
+      <tr><td class="time">盤後</td><td>外資期貨淨空單降至10.75萬口 期指收39,363點</td><td class="src"><a class="src-link" href="https://www.ctee.com.tw/news/20261127700636-430202">工商時報</a></td><td>外資台指期淨空單為107,503口較前日106,275口再增1,228口、續創歷史新高；12月台指期收39,363點（-129點）夜盤震盪；期貨空單未見回補、選前多空拉鋸（市場預期：期貨空單壓力續存、選後觀察是否回補）。</td><td class="tag down">利空</td><td>台指期、大盤</td></tr>
+      <tr><td class="time">11/28</td><td>九合一選舉投票日 台股休市 選後首個反應在週一</td><td class="src"><a class="src-link" href="https://www.businesstoday.com.tw/article/category/183027/post/202610290021/">今周刊</a></td><td>台灣2026九合一選舉於11/28（週六）舉行投票，台股休市；歷史資料顯示選前8個月台股平均報酬-1.81%、無明顯規律；同時舉行「核電」公民投票（市場預期：選後首個交易日11/30開盤觀察外資與權值股反應）。</td><td class="tag neutral">中性</td><td>大盤、金融、能源、半導體</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 二、三大法人動向 ============ -->
+  <h2>二、三大法人動向<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>法人</th><th>買賣超(億元)</th><th>方向</th><th>備註</th></tr></thead>
+    <tbody>
+      <tr><td>外資及陸資</td><td class="num down">-296.28</td><td class="tag down">賣超</td><td>連續第10個交易日賣超，累計賣超5,004.71億元；金額較前日491.81億再收斂至296.28億，連續性賣壓罕見</td></tr>
+      <tr><td>投信</td><td class="num up">+85.19</td><td class="tag up">買超</td><td>買超金額較前日230.51億大幅縮小，單日護盤力道減弱；買超個股以群聯、中華電、奇鋐、台積電、聯電為主</td></tr>
+      <tr><td>自營商</td><td class="num down">-1.95</td><td class="tag down">賣超</td><td>自營商小幅賣超、金額接近持平；由前日買超128.65億轉為小賣超，技術性操作為主</td></tr>
+      <tr><td>三大法人合計</td><td class="num down">-213.04</td><td class="tag down">賣超</td><td>合計賣超213.04億元，較前日132.65億擴大；但大盤仍上漲156點顯示內資散戶接手承接動能</td></tr>
+    </tbody>
+  </table>
+  <ul class="law-list">
+    <li>外資連10日賣超累計5,004.71億元，為近年罕見連續性賣壓；但單日金額自1,236→491→296億持續收斂，顯示集中式殺盤動能邊際趨緩，選前與選後觀察賣超能否出現轉折。</li>
+      <li>外資台指期淨空單升至107,503口（+1,228口）再創歷史新高、連5日刷新紀錄；現貨賣壓雖減緩但期貨空頭部位持續加碼，法人對後市續採中性偏空布局。</li>
+      <li>投信買超85.19億元較前日230.51億大幅縮小、連續性買超仍在；但自營商自連買轉為小幅賣超1.95億元、短線護盤資金動能減弱。</li>
+      <li>外資買賣超個股：外資買超以長榮、國泰金、鴻海、南電、華碩居前；投信買超群聯、中華電、奇鋐、台積電、聯電為主，顯示連結ETF與AI供應鏈權值股為護盤主力。</li>
+  </ul>
+
+  <!-- ============ 三、權值股觀察清單 ============ -->
+  <h2>三、權值股觀察清單<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>標的</th><th>漲跌</th><th>相關消息</th><th>影響</th></tr></thead>
+    <tbody>
+      <tr><td>台積電(2330)</td><td class="num up">+35元 (2,180元, +1.63%)</td><td>尾盤爆1萬張大量買盤由黑翻紅、空頭遭偷襲；單日撐盤主力、SOX同日大漲4.69%預期帶動後續強勢；投信連續買超承接</td><td class="tag up">利多</td></tr>
+      <tr><td>聯發科(2454)</td><td class="num down">-25元 (3,680元, -0.67%)</td><td>盤中最低3,595元、終場跌幅收斂；AI ASIC與Google TPU評價暫承壓；花旗目標價6,800元仍維持高推升空間</td><td class="tag down">利空</td></tr>
+      <tr><td>鴻海(2317)</td><td class="num up">+2.5元 (219元, +1.15%)</td><td>外資買超個股前五名；AI伺服器Q4出貨旺季題材續在、GB300/GB200供應鏈評價回穩</td><td class="tag up">利多</td></tr>
+      <tr><td>廣達(2382)</td><td class="num down">-3元 (278元, -1.07%)</td><td>AI伺服器ODM龍頭小跌、技術面高檔震盪；GB300/Vera Rubin題材續存但短線籌碼調節</td><td class="tag down">利空</td></tr>
+      <tr><td>國巨(2327)</td><td>查無當日明確收盤數字</td><td>被動元件龍頭、11/26漲停收339.5元後11/27未見明確收盤報導；投信持續賣超179張需留意；AI電源MLCC題材仍在</td><td class="tag neutral">中性</td></tr>
+      <tr><td>華新科(2492)</td><td>（今日無重大消息）</td><td>被動元件族群11/27未見獨立行情、11/26漲停後走勢震盪；MLCC漲價題材續觀察</td><td class="tag neutral">中性</td></tr>
+      <tr><td>禾伸堂(3026)</td><td>（今日無重大消息）</td><td>被動元件代理商11/27無獨立題材；11/26漲停約364元後高檔震盪；Vera Rubin供應鏈題材續在</td><td class="tag neutral">中性</td></tr>
+      <tr><td>信昌電(6173)</td><td>（今日無重大消息）</td><td>被動元件、11/27無明確行情；AI電源升級題材中長線續存</td><td class="tag neutral">中性</td></tr>
+      <tr><td>金山電(8042)</td><td>（今日無重大消息）</td><td>小型化被動元件、11/27無獨立新聞；11/26彈逾7%後高檔震盪</td><td class="tag neutral">中性</td></tr>
+      <tr><td>蜜望實(8043)</td><td>（今日無重大消息）</td><td>被動元件代理商族群、11/27無獨立題材</td><td class="tag neutral">中性</td></tr>
+      <tr><td>大毅(2478)</td><td>（今日無重大消息）</td><td>電阻廠族群、11/27未見獨立行情</td><td class="tag neutral">中性</td></tr>
+      <tr><td>凱美(5317)</td><td>（今日無重大消息）</td><td>電解電容廠族群、11/27無獨立題材</td><td class="tag neutral">中性</td></tr>
+      <tr><td>華通(2313)</td><td class="num up">+16.5元 (184.5元, +9.82%)</td><td>PCB族群週漲20.98%最強、低軌衛星「百萬顆」題材帶動、外資回補、訂單升溫；盤中漲停、成交近4.8萬張</td><td class="tag up">利多</td></tr>
+      <tr><td>南電(8046)</td><td class="num down">約-25元 (706元, -3.42%)</td><td>載板三雄盤中走弱；外資回補力道有限；AI先進封裝需求仍為中長線支撐</td><td class="tag down">利空</td></tr>
+      <tr><td>欣興(3037)</td><td class="num down">約-1元 (642元, -0.16%)</td><td>載板廠盤中小跌、尾盤曾見拉抬；AI/HPC載板題材續在、短線等待選後方向</td><td class="tag down">利空</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 四、美股焦點 ============ -->
+  <h2>四、美股焦點（可複委託操作）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th><th>影響</th><th>對台股連動</th></tr></thead>
+    <tbody>
+      <tr><td class="time">11/27收盤</td><td>美股黑色星期五半日大漲 S&amp;P 500單週漲5.6%創4月來最佳</td><td class="src"><a class="src-link" href="https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026">Company Chronicle</a></td><td>道瓊收50,774.94（+591.99／+1.18%）、S&amp;P 500收7,297.49（+114.71／+1.60%）、Nasdaq收24,129.50（+543.70／+2.31%）；單週S&amp;P 500漲5.6%為2025年4月以來最佳週表現、11大類股全面上漲（市場預期：AI/晶片超跌反彈、黑五零售旺季開啟）。</td><td class="tag up">利多</td><td>對台股連動利多：晶片族群帶動、台積電ADR同步走強預期</td></tr>
+      <tr><td class="time">11/27收盤</td><td>費城半導體指數暴漲4.69% AI/晶片族群反攻</td><td class="src"><a class="src-link" href="https://udn.com/news/story/6811/9907695">經濟日報</a></td><td>費半SOX收9,186.71（+411.84／+4.69%）、為美股四大指數中漲最多；盤中最高9,213.64；NVIDIA、Broadcom、AMD、Micron、Lam Research、Applied Materials等晶片股集體走強（市場預期：AI泡沫疑慮暫解、設備股受惠擴產）。</td><td class="tag up">利多</td><td>對台股連動強利多：台積電、聯發科、AI供應鏈週一開盤預期跟進</td></tr>
+      <tr><td class="time">11/27盤中</td><td>存儲晶片與光通訊股集體爆發 SNDK+15.96%、Lumentum逾8%</td><td class="src"><a class="src-link" href="https://swingfolio.com/daily/us/2026-11-27/afternoon">SwingFolio</a></td><td>SanDisk(SNDK)大漲15.96%、Lumentum漲逾8%、閃迪系存儲晶片與光通訊族群集體爆發；Broadcom+3.8%、Amazon+4%、Microsoft+0.6%；成交量稀薄下漲幅放大（市場預期：AI記憶體/光模組需求旺盛題材重返）。</td><td class="tag up">利多</td><td>對台股連動利多：記憶體、光通訊、CCL族群預期週一跟進</td></tr>
+      <tr><td class="time">11/27全日</td><td>黑色星期五零售消費旺季開啟 亞馬遜等消費股受惠</td><td class="src"><a class="src-link" href="https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-midday-nov-27-tech-stocks-recover-and-amazon-posts-black-friday-gains/">Motley Fool</a></td><td>美股11/27（感恩節翌日）半日交易、美東下午1時提前收盤；S&amp;P 500非必需消費類股大漲約2.11%～2.92%居次；Amazon上漲4%、零售消費類股受惠感恩節週銷售數據（市場預期：2026感恩節週可能為2008以來最佳零售表現）。</td><td class="tag up">利多</td><td>對台股連動中性：消費電子（蘋概、筆電ODM）後續題材可延伸</td></tr>
+      <tr><td class="time">11/27盤後</td><td>Fed 12月利率決策 CME FedWatch預期降息機率升高</td><td class="src"><a class="src-link" href="https://investrade.com/market-review-november-27-2026/">Investrade</a></td><td>市場關注12/8-9 FOMC；10月PCE核心物價3.3%雖創3年新高，但黑五當日科技股暴衝顯示市場視通膨壓力已充分反映、資金回補風險性資產（市場預期：政策利率預期短線仍為股市定價核心變數）。</td><td class="tag neutral">中性</td><td>對台股連動中性：美債殖利率動向與聯準會政策為後續觀察重點</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 四之二、美股指數與板塊動向 ============ -->
+  <h2>美股指數與板塊動向<span class="core-tag">CORE</span></h2>
+  <table class="index-table">
+    <thead><tr><th>指數</th><th>收盤</th><th>漲跌</th><th>漲跌幅</th></tr></thead>
+    <tbody>
+      <tr><td>道瓊工業指數</td><td class="num">50,774.94</td><td class="num up">+591.99</td><td class="pct up">+1.18%</td></tr>
+      <tr><td>S&amp;P 500</td><td class="num">7,297.49</td><td class="num up">+114.71</td><td class="pct up">+1.60%</td></tr>
+      <tr><td>那斯達克綜合指數</td><td class="num">24,129.50</td><td class="num up">+543.70</td><td class="pct up">+2.31%</td></tr>
+      <tr><td>費城半導體指數(SOX)</td><td class="num">9,186.71</td><td class="num up">+411.84</td><td class="pct up">+4.69%</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>板塊（GICS）</th><th>漲跌幅</th><th>表現</th><th>當日驅動/備註</th></tr></thead>
+    <tbody>
+      <tr><td>資訊科技</td><td class="pct up">+2.80%</td><td class="tag up">領漲</td><td>半導體與AI/晶片族群暴衝領軍、NVIDIA/Broadcom/AMD/Micron集體走強；SOX同日+4.69%、台積電ADR同步升</td></tr>
+      <tr><td>通訊服務</td><td class="pct up">+1.56%</td><td class="tag up">強勢</td><td>Alphabet、Meta等網路巨頭走強；科技AI應用與廣告動能回升帶動板塊中位表現</td></tr>
+      <tr><td>非必需消費</td><td class="pct up">+2.72%</td><td class="tag up">領漲</td><td>Amazon漲4%、黑色星期五零售旺季開啟；2026感恩節週可能為2008以來最佳消費表現</td></tr>
+      <tr><td>必需消費</td><td class="pct up">+0.51%</td><td class="tag up">落後</td><td>防禦類股相對落後、資金輪動至成長與消費類股；板塊漲幅為11類股後段</td></tr>
+      <tr><td>能源</td><td class="pct up">+1.29%</td><td class="tag up">中段</td><td>油價高檔震盪、能源股隨大盤走升；年初至今類股累計漲幅37%為S&amp;P 500最佳板塊</td></tr>
+      <tr><td>金融</td><td class="pct up">+1.15%</td><td class="tag up">中段</td><td>美債殖利率上行、淨利差擴張預期；大型銀行與保險股隨大盤同向走升</td></tr>
+      <tr><td>醫療保健</td><td class="pct up">+0.21%</td><td class="tag up">最弱</td><td>類股漲幅為11類股之末；資金自防禦類股撤出、轉向AI/消費/原物料等成長類股</td></tr>
+      <tr><td>工業</td><td class="pct up">+1.56%</td><td class="tag up">中段</td><td>國防、航太與機械股同步走升；AI基建相關工業股受惠資料中心擴建題材</td></tr>
+      <tr><td>原物料</td><td class="pct up">+2.06%</td><td class="tag up">強勢</td><td>資源股反彈；大宗商品與化工類股受惠弱勢美元與全球需求回溫預期</td></tr>
+      <tr><td>不動產</td><td class="pct up">+0.62%</td><td class="tag up">落後</td><td>利率敏感類股漲幅溫和、REITs小漲；市場仍關注12月FOMC政策走向</td></tr>
+      <tr><td>公用事業</td><td class="pct up">+0.15%</td><td class="tag up">最弱</td><td>防禦類股續落後；AI電力需求題材續存但短線避險資金轉出</td></tr>
+    </tbody>
+  </table>
+  <ul class="law-list">
+    <li>11/27全天呈現強勢「風險開啟」（Risk-On）輪動格局：科技、非必需消費、原物料三大成長類股領漲、防禦類股（醫療保健、公用事業、必需消費）相對落後；S&amp;P 500全11類股全面上漲為週內最強勢交易日。</li>
+      <li>資訊科技板塊+2.80%領軍、SOX暴漲4.69%，對台股電子權值股連動研判為「強利多」：台積電2330、聯發科2454、鴻海2317、廣達2382、記憶體/PCB/光通訊族群預期週一（11/30）開盤跟進走強，台積電ADR同步上揚強化此預期；惟外資期貨淨空單10.75萬口未見回補、賣壓反轉需觀察現貨實際動向。</li>
+  </ul>
+
+  <!-- ============ 五、日本（參考） ============ -->
+  <h2>五、日本（參考）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th></tr></thead>
+    <tbody>
+      <tr><td class="time">11/27收盤</td><td>日經225大漲2.11% 本週回升4% 半導體股領軍</td><td class="src"><a class="src-link" href="https://uanalyze.com.tw/articles/2854861614">UAnalyze</a></td><td>日經225指數11/27收58,711點（+2.11%）、東證股價指數收3,815點（+1.73%）；半導體與科技股領漲、與美股科技面同步；惟11月累計仍下跌約8.4%、反彈尚未抵消本月跌幅。</td></tr>
+      <tr><td class="time">11/27全日</td><td>東京11月核心CPI升至2.9% 日銀12月升息預期增溫</td><td class="src"><a class="src-link" href="https://www.top1markets.com/tw/news/japanese-yen-usd-jyp-159-cpi-boj-december-rate-hike-intervention-analysis-f28">Top1Markets</a></td><td>東京11月核心CPI年增2.9%、達年內最高，市場關注日銀12月政策會議是否升息；美元兌日圓盤中在159.46附近、日圓續偏弱、日本政府干預風險升高（市場預期：日銀升息路徑與日圓走勢為後續觀察重點）。</td></tr>
+      <tr><td class="time">11/27</td><td>日圓偏弱震盪 美元/日圓159關卡拉鋸</td><td class="src"><a class="src-link" href="https://zai.diamond.jp/articles/-/499778">Zai Diamond</a></td><td>美元/日圓11/27在159.30～159.46區間震盪、日圓續承壓；日銀升息預期與美元走勢多空角力；日圓貶值對日本出口電子股構成相對優勢、間接影響台廠電子出口定價競爭力。</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 六、香港（參考） ============ -->
+  <h2>六、香港（參考）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th></tr></thead>
+    <tbody>
+      <tr><td class="time">11/27收盤</td><td>恆生指數大漲2.11% 收22,694點 恆生科技指數暴漲6.45%</td><td class="src"><a class="src-link" href="https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-11-27/doc-inkaefwe7906295.shtml">新浪財經</a></td><td>恆生指數收22,694.77（+467.89／+2.11%），國企指數收7,644.18（+2.01%），恆生科技指數收3,637.88（+6.45%）；科網股普漲、晶片股續強；全日成交2,571.40億港幣（市場預期：國常會重磅消息帶動情緒、週線累漲1.27%）。</td></tr>
+      <tr><td class="time">11/27全日</td><td>智譜、MINIMAX等AI股暴漲逾17% 港股AI族群走強</td><td class="src"><a class="src-link" href="https://www.chinanews.com.cn/cj/2026/11-27/10739070.shtml">中新網</a></td><td>港股科網AI股智譜、MINIMAX等漲逾17%，陸港AI概念股集體走強；恆生科技指數單日+6.45%為全球主要指數最強表現；與美股晶片同向大漲連動（市場預期：中港資金輪動效應、AI題材評價擴張）。</td></tr>
+      <tr><td class="time">11/27全日</td><td>港股晶片股持續走強 與美股SOX同步</td><td class="src"><a class="src-link" href="https://news.futunn.com/hk/post/1005830372/hong-kong-stocks-close-nov-27-hang-seng-index-rises">富途</a></td><td>港股晶片股11/27持續走強、連動美股費半暴漲4.69%；國企股與金融股隨大盤同步上行；港股12月政策與國常會後續訊號為觀察重點。</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 七、跨市場連動分析 ============ -->
+  <h2>七、跨市場連動分析</h2>
+  <ul class="law-list">
+    <li>美股→台股連動研判（強利多偏向）：11/27黑色星期五半日美股全面大漲，道瓊+1.18%、S&amp;P 500+1.60%、Nasdaq+2.31%、費半SOX暴漲4.69%，11大類股全面上揚、科技/非必需消費/原物料三大成長類股領軍；台股11/30（週一）開盤預期跟進，台積電2330、聯發科2454、記憶體、PCB、光通訊族群為受惠主力，惟選後政治情緒與外資賣超是否逆轉為關鍵觀察。</li>
+      <li>匯率影響：新台幣11/26曾升值至32.947元、11/27美元/日圓在159.46高檔震盪、人民幣與港幣強勢；日圓續弱對台廠電子出口在日本市場定價相對不利，但主要電子代工廠以美元計價受影響有限；新台幣後續走勢將受選後資金流向影響。</li>
+      <li>中港與全球連動：恆生科技指數+6.45%、日經+2.11%、美股大漲與港日科技股同步，顯示全球AI/科技輪動格局重啟；台股11/30開盤預期承接此全球風險開啟情緒，但外資期貨淨空單10.75萬口歷史新高與選後政治變數為最大不確定因素。</li>
+  </ul>
+
+  <!-- ============ 八、今日總覽 ============ -->
+  <h2>八、今日總覽</h2>
+  <div class="overview">
+    <div class="mood">整體氛圍：利多（週末後週一開盤期）</div>
+    <ul class="law-list">
+      <li>台股關注重點一（選後開盤）：11/28九合一選舉投票日台股休市，11/30（週一）為選後首個交易日，開盤關注外資賣超能否逆轉、權值股與金融類股反應；同時美股11/27大漲、SOX+4.69%為週一台股電子股帶來強利多預期。</li>
+      <li>台股關注重點二（籌碼面）：外資連10日賣超296億、累計5,004.71億元連續性賣壓罕見但金額已連3日收斂；外資期貨淨空單107,503口再創歷史新高，若週一賣超未現回補、現貨反彈動能將受限；觀察投信買超85.19億元是否轉強、權值股撐盤能否延續。</li>
+      <li>台股關注重點三（族群輪動）：PCB族群分化（華通強勢、南電/欣興/景碩弱）、被動元件11/27未見獨立行情、AI/半導體權值股由台積電單撐；週一若美股利多帶動，電子權值股、記憶體、光通訊、CCL族群預期為反彈主力。</li>
+      <li>美股關注重點一（科技反攻）：費半SOX暴漲4.69%、Nasdaq+2.31%、11大類股全面上漲、S&amp;P 500單週漲5.6%為2025年4月以來最佳；AI/晶片泡沫疑慮暫解、記憶體與光通訊族群強勢、黑五零售消費旺季開啟。</li>
+      <li>美股關注重點二（政策變數）：12月8-9日FOMC會議為下階段核心變數、10月PCE核心3.3%通膨壓力仍在；但黑五當日科技股暴衝顯示市場已消化通膨預期、資金回補風險性資產。</li>
+      <li>風險提示一：外資台指期淨空單10.75萬口再創新高未見回補、連10日現貨賣超累計5,004億元，若賣壓未現轉折，台股反彈動能恐受壓制；需觀察11/30開盤後外資動向。</li>
+      <li>風險提示二：九合一選舉結果可能引發短線政治情緒反應、核電公投結果對能源相關類股可能有政策面影響；同時12月FOMC政策與地緣政治變數仍為全球風險資產定價核心變數，操作需控制部位與風險。</li>
+    </ul>
+  </div>
+
+  <footer class="brief-foot">
+    本簡報為資訊整理，非投資建議。「事實」與「市場預期／分析觀點」已於摘要中區分標示。<br>
+    自動產出於 2026/11/29 06:30（UTC+8）。
+  </footer>
+</body>
+</html>
