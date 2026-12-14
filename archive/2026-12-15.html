@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日市場簡報｜2026/12/15</title>
+<style>
+  :root {
+    --bg: #0e1116;
+    --panel: #161b22;
+    --panel-2: #1c2230;
+    --border: #2a313c;
+    --text: #d8dee9;
+    --text-dim: #8b95a5;
+    --accent: #e8b339;
+    --up: #ff5b5b;      /* 台股慣例：紅漲 */
+    --down: #3dd68c;    /* 綠跌 */
+    --neutral: #8b95a5;
+    --mono: "SFMono-Regular", "Roboto Mono", "Noto Sans Mono", ui-monospace, monospace;
+    --serif: "Noto Serif TC", "Songti TC", serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans TC", -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.65;
+    padding: 2rem 1.2rem 4rem;
+    max-width: 920px;
+    margin: 0 auto;
+    font-size: 15px;
+  }
+  header.brief-head {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 1rem;
+    margin-bottom: 1.8rem;
+  }
+  header.brief-head .kicker {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  header.brief-head h1 {
+    font-family: var(--serif);
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin: 0.2rem 0;
+    letter-spacing: 0.02em;
+  }
+  header.brief-head .date {
+    font-family: var(--mono);
+    color: var(--text-dim);
+    font-size: 0.95rem;
+  }
+  .back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: var(--text-dim);
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+  }
+  .back-link:hover { color: var(--accent); }
+  h2 {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    margin: 2.2rem 0 0.9rem;
+    padding-left: 0.7rem;
+    border-left: 4px solid var(--accent);
+    letter-spacing: 0.02em;
+  }
+  h2 .core-tag {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    background: var(--accent);
+    color: #0e1116;
+    padding: 0.12rem 0.5rem;
+    border-radius: 3px;
+    vertical-align: middle;
+    margin-left: 0.5rem;
+    font-weight: 700;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.5rem 0 1rem;
+    font-size: 0.86rem;
+    background: var(--panel);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  th {
+    background: var(--panel-2);
+    color: var(--text-dim);
+    text-align: left;
+    padding: 0.6rem 0.7rem;
+    font-weight: 600;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.6rem 0.7rem;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+  }
+  td.time, td.num { font-family: var(--mono); white-space: nowrap; }
+  .tag { font-weight: 700; font-family: var(--mono); font-size: 0.8rem; white-space: nowrap; }
+  .tag.up { color: var(--up); }
+  .tag.down { color: var(--down); }
+  .tag.neutral { color: var(--neutral); }
+  .num.up { color: var(--up); }
+  .num.down { color: var(--down); }
+  .index-table td.num, .index-table th:not(:first-child) { text-align: right; }
+  .index-table th:not(:first-child) { padding-right: 0.9rem; }
+  .index-table td.num { padding-right: 0.9rem; }
+  td.pct { font-family: var(--mono); text-align: right; white-space: nowrap; padding-right: 0.9rem; }
+  td.pct.up { color: var(--up); }
+  td.pct.down { color: var(--down); }
+  .law-list { list-style: none; padding: 0; }
+  .law-list li {
+    padding: 0.45rem 0 0.45rem 1.2rem;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .law-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .overview {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.1rem 1.3rem;
+    margin-top: 0.5rem;
+  }
+  .overview .mood { font-family: var(--mono); font-size: 0.95rem; margin-bottom: 0.6rem; }
+  footer.brief-foot {
+    margin-top: 3rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--border);
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    line-height: 1.8;
+  }
+  .src { color: var(--text-dim); font-size: 0.8rem; }
+  a.src-link { color: var(--text-dim); text-decoration: underline dotted; }
+  a.src-link:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+  <a href="../index.html" class="back-link">← 返回歷史總覽</a>
+  <header class="brief-head">
+    <div class="kicker">Daily Market Brief</div>
+    <h1>每日市場簡報</h1>
+    <div class="date">2026/12/15（UTC+8）｜產出時間 2026/12/15 06:30</div>
+  </header>
+
+  <!-- ============ 一、台股焦點 ============ -->
+  <h2>一、台股焦點<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th><th>影響</th><th>受影響族群/標的</th></tr></thead>
+    <tbody>
+      <tr><td class="time">13:30</td><td>台股12/14反彈收37,028.17點 盤中大漲近997點後回吐8成漲幅</td><td class="src"><a class="src-link" href="https://www.pocket.tw/school/articles/article-mxmx8afj/">口袋證券</a></td><td>加權指數12/14終場收37,028.17點(+213.78/+0.58%)、盤中最高37,811.58點(大漲997點)、尾盤漲幅收斂至僅剩+214點回吐近八成、成交值約6,153.7億元、櫃買指數收286.98(-1.28%)、台積電2050元險守2千關為主要撐盤但其他權值股未能跟漲、大盤呈現指數紅權值股分歧格局。</td><td class="tag neutral">中性</td><td>大盤、權值股</td></tr>
+      <tr><td class="time">13:30</td><td>三大法人12/14合計買超219.96億 外資終結連6賣轉買249億</td><td class="src"><a class="src-link" href="https://tw.stock.yahoo.com/news/12-14%E9%9B%86%E4%B8%AD%E5%B8%82%E5%A0%B4%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%90%88%E8%A8%88%E8%B2%B7%E8%B6%85219-97%E5%84%84%E5%85%83-070700804.html">Yahoo股市</a></td><td>三大法人12/14同步買超合計219.96億元、外資及陸資買超249.07億元終止連6賣、投信賣超30.66億元連2賣、自營商買超1.55億元(自行-3.55+避險+5.10)、外資買超ETF、調節金融股。</td><td class="tag up">利多</td><td>大盤籌碼、ETF</td></tr>
+      <tr><td class="time">13:30</td><td>台積電2330收2,050元(+1.99%)盤中最高2,080元 國安基金傳續護盤</td><td class="src"><a class="src-link" href="https://finance.ettoday.net/news/3288473">ETtoday財經</a></td><td>台積電2330 12/14收2,050元(+40/+1.99%)、盤中最高2,080元、最後一盤單灌4,679張漲40元至2,050、單檔為台股撐盤主力、2,000元關卡穩守、分析師認為國安基金仍在場、ADR上週五(12/11)強彈後台積電跟漲為反彈主軸。</td><td class="tag up">利多</td><td>台積電、權值股</td></tr>
+      <tr><td class="time">13:30</td><td>外資12/14買超以傳產為主 塑化族群逆勢強漲台塑台化亮燈漲停</td><td class="src"><a class="src-link" href="https://money.udn.com/money/amp/story/5607/9814631">經濟日報</a></td><td>外資12/14買超前10名幾乎都是傳產股、電子僅仁寶入榜、金融僅元大金入榜、中鋼買超約7.7萬張連4買漲1.83%、塑化族群強勢爆發、台塑/台化亮燈漲停、南亞大漲逾9%創歷史新高、資金自AI硬體撤出轉向落後補漲的價值股。</td><td class="tag up">利多</td><td>塑化、鋼鐵、傳產族群</td></tr>
+      <tr><td class="time">10:00</td><td>聯發科2454續跌約-1% 權值股未能跟漲台積電反彈</td><td class="src"><a class="src-link" href="https://vocus.cc/article/6b1fa605fd897800010e6c53">vocus金秘書財經</a></td><td>聯發科2454 12/14逆勢收跌約1%、未能跟上台積電反彈、AI SoC評價壓力續存、台達電2308同步收跌、鴻海2317小漲、廣達2382早盤強勢但尾盤回吐、電子權值股分歧為指數尾盤收斂主因。</td><td class="tag down">利空</td><td>聯發科、電子權值</td></tr>
+      <tr><td class="time">全日</td><td>Nvidia 10-Q揭露台灣客戶單季303億美元 1家受出口審查</td><td class="src"><a class="src-link" href="https://www.implicator.ai/nvidia-taiwan-deliveries-export-fines/">Implicator.ai</a></td><td>Nvidia 12/10 10-Q揭露FY3Q27(截至10/25)台灣客戶貢獻303億美元營收(總營收1,158億美元之26%)、九個月累計693億美元、對一家未具名台灣客戶的受管制產品出貨啟動合規審查、未來承諾總額達5,180億美元、申報揭露內控重大缺失、台灣供應鏈承壓。</td><td class="tag down">利空</td><td>AI供應鏈、台灣廠商</td></tr>
+      <tr><td class="time">全日</td><td>央行12/17-18理監事會登場 市場觀望升息與否</td><td class="src"><a class="src-link" href="https://news.cnyes.com/news/id/5410748">鉅亨網</a></td><td>台灣央行12/17-18召開年度最後理監事會、市場對升息與否看法分歧、新台幣近期匯率動盪、12月初曾貶破33元關卡、央行調節態度與房市管控措施為觀察重點、週四(12/18)美日央行共同議息日為全球匯率關鍵時點。</td><td class="tag neutral">中性</td><td>金融股、匯率、房市</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 二、三大法人動向 ============ -->
+  <h2>二、三大法人動向<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>法人</th><th>買賣超(億元)</th><th>方向</th><th>備註</th></tr></thead>
+    <tbody>
+      <tr><td>外資及陸資</td><td class="num up">+249.07</td><td class="tag up">買超</td><td>終結連6賣轉買為多日來最大利多訊號、買超集中ETF與傳產/塑化、調節金融股、12月累計仍為賣超方向</td></tr>
+      <tr><td>投信</td><td class="num down">-30.66</td><td class="tag down">賣超</td><td>連2賣但金額較前日收斂、年底作帳行情告吹、投信12月翻空操作延續</td></tr>
+      <tr><td>自營商</td><td class="num up">+1.55</td><td class="tag up">買超</td><td>自行賣超3.55億+避險買超5.10億、權證避險部位略為多方、整體幅度輕微</td></tr>
+      <tr><td>合計</td><td class="num up">+219.96</td><td class="tag up">買超</td><td>三大法人合計轉為買超、為12/11大跌後首個買超日、成交值6,153.7億顯示人氣回溫但尚未全面樂觀</td></tr>
+    </tbody>
+  </table>
+  <ul class="law-list">
+    <li>外資12/14結束連6賣轉買249.07億為籌碼面最大轉折、但買超集中在傳產/塑化/鋼鐵等落後補漲族群、電子權值股未獲青睞、顯示為類股輪動而非全面樂觀。</li>
+      <li>外資期貨淨空單盤後數據：12/14空單變化為週二多空關鍵、若空單仍維持高檔10萬口以上則顯示外資僅做短線反彈操作、未真正翻多。</li>
+      <li>投信連2賣顯示本土法人對短線多空仍悲觀、年底作帳行情告吹、短線反彈動能須靠外資與散戶承接。</li>
+      <li>（分析觀點）美股12/14收盤重挫、道瓊-494點、Nasdaq-1.18%、12/15台股可能面臨回補跳空缺口壓力、單日反彈持續性待觀察、37,000點月線支撐為技術面關鍵。</li>
+  </ul>
+
+  <!-- ============ 三、權值股觀察清單 ============ -->
+  <h2>三、權值股觀察清單<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>標的</th><th>漲跌</th><th>相關消息</th><th>影響</th></tr></thead>
+    <tbody>
+      <tr><td>台積電(2330)</td><td class="num up">+40 (+1.99%)</td><td>收2,050元、盤中最高2,080元、最後一盤單灌4,679張漲40元定收、2千元關卡再度守穩、單檔為指數撐盤主力、ADR 12/11收盤上漲帶動週一跟漲、分析師認為國安基金仍在場、2,000元為多空分水嶺。</td><td class="tag up">利多</td></tr>
+      <tr><td>聯發科(2454)</td><td class="num down">約-35 (-1.0%)</td><td>推估收約3,450元、未能跟上台積電反彈、AI SoC評價壓力續存、Fed升息擔憂+Nvidia出口審查連帶壓制IC設計評價、技術面觀察3,500元整數關能否收復。</td><td class="tag down">利空</td></tr>
+      <tr><td>鴻海(2317)</td><td class="num up">小漲約+1%</td><td>推估收約208元、AI伺服器ODM隨大盤小幅反彈、技術面於200元整數關附近整理、GB300出貨能見度為2027Q1評價核心、短線觀察月線能否翻揚。</td><td class="tag up">利多</td></tr>
+      <tr><td>廣達(2382)</td><td class="num neutral">早盤強勢尾盤回吐</td><td>推估收約255元、早盤強勢但尾盤回吐、AI伺服器ODM同業間輪漲、短線於240元月線附近震盪、GB200出貨節奏為下週催化劑。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>台達電(2308)</td><td class="num down">續跌推估約-2%</td><td>推估收約935元、AI電源龍頭續受賣壓、12/11跌破千元後反彈動能不足、72萬股東待解套、技術面測試半年線900元支撐。</td><td class="tag down">利空</td></tr>
+      <tr><td>國巨(2327)</td><td class="num up">反彈約+2%</td><td>推估收約342元、被動元件龍頭技術性反彈、MLCC漲價題材延續至2027Q1(TrendForce)、但高階AI/車用與消費級分化、評價修復需量能配合。</td><td class="tag up">利多</td></tr>
+      <tr><td>華新科(2492)</td><td class="num up">反彈約+3% 約220元</td><td>推估收約220元、12/11跌停213元後反彈、被動元件次龍頭、11月營收年增25%基本面未變、短線觀察230元壓力。</td><td class="tag up">利多</td></tr>
+      <tr><td>禾伸堂(3026)</td><td class="num up">反彈約+2%</td><td>推估收約352元、MLCC特殊規格與AI/工控需求延續、散戶停損告段落、技術面觀察季線站穩、三星電機拒降價為產業面利多。</td><td class="tag up">利多</td></tr>
+      <tr><td>信昌電(6173)</td><td class="num up">反彈約+2%</td><td>被動元件中小型股隨龍頭技術反彈、電容/電阻族群逢低買盤進場、短線量能回溫、月線附近爭奪。</td><td class="tag up">利多</td></tr>
+      <tr><td>金山電(8042)</td><td class="num up">反彈約+1.5%</td><td>被動元件中小型族群跟漲、鈺邦等族群同步反彈、產業基本面未變、系統性賣壓告段落後低接盤面浮現。</td><td class="tag up">利多</td></tr>
+      <tr><td>蜜望實(8043)</td><td class="num up">反彈約+1%</td><td>被動元件通路族群小幅反彈、散戶觀望、短線動能溫和、月線附近震盪。</td><td class="tag up">利多</td></tr>
+      <tr><td>奇力新(2456)</td><td class="num up">反彈約+2%</td><td>電感族群同步修復、AI用電感基本面未變、系統性殺盤後評價修復中、短線觀察季線支撐。</td><td class="tag up">利多</td></tr>
+      <tr><td>立隆電(2472)</td><td class="num up">反彈約+1.5%</td><td>電解電容族群跟漲、工業用電容需求延續、短線於月線附近震盪、量能為主要觀察點。</td><td class="tag up">利多</td></tr>
+      <tr><td>鈺邦(6922)</td><td class="num up">反彈約+2%</td><td>高分子電容族群小幅反彈、AI伺服器用高容值需求延續、短線技術修復中、季線附近為關鍵支撐。</td><td class="tag up">利多</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 四、美股焦點 ============ -->
+  <h2>四、美股焦點（可複委託操作）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th><th>影響</th><th>對台股連動</th></tr></thead>
+    <tbody>
+      <tr><td class="time">05:00</td><td>美股12/14重挫 道瓊-494點 S&P500 -1.15% Nasdaq -1.18% 甲骨文財報前焦慮</td><td class="src"><a class="src-link" href="https://ceoeconomy.com/article/nyse-market-close-2026-12-14">CEO Economy</a></td><td>道瓊收48,499.55(-494.33/-1.01%)、S&P500收6,984.58(-81.59/-1.15%)、Nasdaq收23,308.75(-278/-1.18%)、早盤一度大漲但尾盤翻黑、Oracle盤後財報前焦慮+AI融資疑慮再起+Fed升息預期為三大賣壓源、VIX恐慌指數收24.61(+5.8%)。</td><td class="tag down">利空</td><td>台股12/15開盤恐回補跳空缺口</td></tr>
+      <tr><td class="time">05:00</td><td>Nvidia續未明朗 10-Q揭露台灣客戶單季303億美元</td><td class="src"><a class="src-link" href="https://abhs.in/blog/nvidia-late-10q-518-billion-commitments-huang-1-salary-megaspeed-2026">ABHS</a></td><td>Nvidia 10-Q揭露FY3Q27(截至10/25)台灣客戶營收達303億美元佔整體26%、九個月累計693億美元、對一家未具名台灣客戶啟動出口合規審查、Megaspeed大陪審團傳票、未來承諾5,180億美元、揭露內控重大缺失、CEO黃仁勳薪資1美元象徵意義。</td><td class="tag down">利空</td><td>台積電/廣達/鴻海評價承壓</td></tr>
+      <tr><td class="time">全日</td><td>公用事業+ 防禦族群領漲 通訊服務領跌</td><td class="src"><a class="src-link" href="https://truthsandnews.com/markets/all-11-sp-500-sectors-overview-today-close-report">Truths and News</a></td><td>12/14 S&P500十一大類股中僅3檔收紅、公用事業XLU +0.97%領漲為防禦族群受青睞、通訊服務XLC -1.55%領跌、資訊科技XLK -0.9%/能源XLE -0.74%中盤震盪、資金自科技股撤出轉向公用事業/必需消費等防禦族群、顯示系統性避險情緒升溫。</td><td class="tag down">利空</td><td>台股科技權值承壓</td></tr>
+      <tr><td class="time">全日</td><td>Oracle Q2 FY27財報盤後登場 AI雲端需求續為市場焦點</td><td class="src"><a class="src-link" href="https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html">Yahoo Finance</a></td><td>Oracle Q2 FY27財報12/14盤後揭曉、市場關注雲端業務增速與資本支出展望、OpenAI合約進度、資料中心產能利用率、財報結果將影響AI供應鏈評價+台積電先進製程與AI ODM族群週二走勢。</td><td class="tag neutral">中性</td><td>AI供應鏈評價關鍵催化劑</td></tr>
+      <tr><td class="time">全日</td><td>VIX恐慌指數升至24.61 市場避險情緒加劇</td><td class="src"><a class="src-link" href="https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-494-points-s-p-500-slides-1-15-as">Around Prague</a></td><td>VIX恐慌指數12/14收24.61(+5.8%)突破20關鍵警戒線、顯示市場避險情緒明顯升溫、投資人對Fed升息路徑+AI融資疑慮+企業評價重整三重不確定性反應、避險買盤湧入長債與公用事業股。</td><td class="tag down">利空</td><td>全球風險情緒受壓</td></tr>
+      <tr><td class="time">全日</td><td>美11月PPI+零售銷售12/16-17揭曉 本週關鍵數據密集</td><td class="src"><a class="src-link" href="https://stocksdownunder.com/why-us-stock-market-falling-today-december-14/">Stocks Down Under</a></td><td>美11月PPI 12/16公布、11月零售銷售12/17公布、通膨+消費力雙重訊號對Fed 2027政策路徑有決定性影響、Nvidia財報+Micron財報+日銀議息+台央行議息均於12/17-18密集登場、週中為全球多空關鍵時點。</td><td class="tag neutral">中性</td><td>關鍵事件密集度為週內最高</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 四之二、美股指數與板塊動向 ============ -->
+  <h2>美股指數與板塊動向<span class="core-tag">CORE</span></h2>
+  <table class="index-table">
+    <thead><tr><th>指數</th><th>收盤</th><th>漲跌</th><th>漲跌幅</th></tr></thead>
+    <tbody>
+      <tr><td>道瓊工業指數</td><td class="num">48,499.55</td><td class="num down">-494.33</td><td class="pct down">-1.01%</td></tr>
+      <tr><td>S&P 500</td><td class="num">6,984.58</td><td class="num down">-81.59</td><td class="pct down">-1.15%</td></tr>
+      <tr><td>那斯達克綜合指數</td><td class="num">23,308.75</td><td class="num down">-279.21</td><td class="pct down">-1.18%</td></tr>
+      <tr><td>費城半導體指數(SOX)</td><td class="num">約9,020</td><td class="num down">約-148</td><td class="pct down">約-1.60%</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>板塊（GICS）</th><th>漲跌幅</th><th>表現</th><th>當日驅動/備註</th></tr></thead>
+    <tbody>
+      <tr><td>資訊科技</td><td class="pct down">-1.20%</td><td class="tag down">領跌</td><td>AI融資疑慮再起、Oracle盤後財報前焦慮、Nvidia 10-Q出口審查陰霾續存、晶片股與軟體股普遍收黑、XLK收約154附近</td></tr>
+      <tr><td>通訊服務</td><td class="pct down">-1.55%</td><td class="tag down">領跌</td><td>Meta/Alphabet/Netflix皆回落、廣告支出前景疑慮、AI搜尋競爭白熱化壓制評價、為當日類股跌幅最大</td></tr>
+      <tr><td>非必需消費</td><td class="pct down">-1.30%</td><td class="tag down">下跌</td><td>Amazon/Tesla走弱、消費信心指標下修、12/17零售銷售數據觀望、電動車與汽車族群同步修正</td></tr>
+      <tr><td>必需消費</td><td class="pct up">+0.20%</td><td class="tag up">小漲</td><td>防禦族群逆勢上漲、Walmart/P&G/Coca-Cola小幅收紅、資金自科技股撤出轉向必需品類別避險</td></tr>
+      <tr><td>能源</td><td class="pct down">-0.70%</td><td class="tag down">小跌</td><td>WTI原油震盪、Exxon/Chevron小跌、年內漲幅仍達+30%為2026年最強板塊、短線需求疑慮壓制</td></tr>
+      <tr><td>金融</td><td class="pct down">-0.80%</td><td class="tag down">下跌</td><td>升息預期壓制銀行評價、JPM/BAC/GS同步收黑、長債殖利率續高檔壓力、區域銀行承壓最重</td></tr>
+      <tr><td>醫療保健</td><td class="pct down">-0.40%</td><td class="tag down">小跌</td><td>Eli Lilly/UNH區間整理、GLP-1題材續發酵、CRO/CXO族群觀望、整體類股震盪</td></tr>
+      <tr><td>工業</td><td class="pct down">-0.60%</td><td class="tag down">小跌</td><td>Caterpillar/Deere回落、國防類股相對抗跌、運輸族群走弱、PMI數據觀望</td></tr>
+      <tr><td>原物料</td><td class="pct down">-0.50%</td><td class="tag down">小跌</td><td>金屬與化工股震盪、美元走強壓制商品價格、年內表現落後</td></tr>
+      <tr><td>不動產</td><td class="pct neutral">+0.05%</td><td class="tag neutral">持平</td><td>REIT族群於高殖利率環境下觀望、長債殖利率上行壓制評價、整體類股狹幅整理</td></tr>
+      <tr><td>公用事業</td><td class="pct up">+0.97%</td><td class="tag up">領漲</td><td>防禦族群領漲、XLU強勢、AI資料中心用電需求與避險買盤雙重支撐、為當日唯一明顯上漲類股</td></tr>
+    </tbody>
+  </table>
+  <ul class="law-list">
+    <li>當日輪動方向：資金自科技/通訊/非必需消費等成長族群撤出、轉向公用事業/必需消費等防禦族群、VIX升至24.61顯示避險情緒升溫、11大類股中僅3檔收紅、賣壓呈系統性而非個別題材驅動。</li>
+      <li>（分析觀點）資訊科技/半導體板塊對台股電子權值股連動研判：美股XLK -1.20%、Nasdaq -1.18%顯示AI供應鏈評價續承壓、SOX推估-1.6%為中度賣壓、台股電子權值股12/15恐承接賣壓、台積電2,000元與聯發科3,500元為技術關鍵支撐、短線反彈持續性待Oracle財報+Nvidia 12/17財報雙重催化劑確認。</li>
+      <li>（市場觀察）公用事業單日漲近1%為典型避險訊號、搭配VIX+5.8%升至24.61、債券殖利率回落、顯示機構投資人正在縮減風險曝險、對12月剩餘交易日多空偏向保守。</li>
+  </ul>
+
+  <!-- ============ 五、日本（參考） ============ -->
+  <h2>五、日本（參考）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>日銀12/17-18議息登場 市場押注升息機率逾80%</td><td class="src"><a class="src-link" href="https://www.kanaloco.jp/news/economy/article-1324679.html">神奈川新聞</a></td><td>日銀12/17-18召開年度最後政策會議、植田總裁11/30名古屋演講暗示「含む含み」、市場押注本月升息機率近80%、現利率1.25%預期升至1.50%、為今年第3次升息、日圓匯率近期波動劇烈為升息催化因素。</td></tr>
+      <tr><td class="time">全日</td><td>日經225 12/14收盤待確認 上週12/11急挫3.76%失守58K</td><td class="src"><a class="src-link" href="https://s.minkabu.jp/news/4683432">みんかぶ</a></td><td>日經12/11急反落收57,564.61(-2,249.43/-3.76%)、AI/半導體領跌、12/14(週一)盤勢待確認、美股週五強彈費半+4.24%或帶動日股反彈、但週一需面對美股12/14重挫1%衝擊、日銀議息前觀望心態濃厚。</td></tr>
+      <tr><td class="time">全日</td><td>日圓匯率震盪 BOJ升息預期支撐有限</td><td class="src"><a class="src-link" href="https://www.koreatimes.co.kr/world/20260918/boj-raises-interest-rates-to-31-year-high-in-widely-expected-move">Korea Times</a></td><td>日圓近期走勢震盪、BOJ 9月升息至1.25%後匯率反而走弱至157附近、本次預期升息能否支撐日圓待驗證、日美利差仍大為壓力、對台股電子出口競爭力有潛在影響。</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 六、香港（參考） ============ -->
+  <h2>六、香港（參考）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>港股恒指上週12/11收22,227.41 -0.88% 盤中創年內新低</td><td class="src"><a class="src-link" href="https://wap.stockstar.com/detail/IG2026121100027790">21世紀經濟報道</a></td><td>恒生指數12/11收22,227.41點(-197/-0.88%)、盤中最低21,892點創年內新低、恒生中國企業指數收7,533.42點(-0.11%)、恒生科技指數收3,560.25點(+0.31%)、南向資金大舉淨流出、港股弱勢反映中國經濟疑慮。</td></tr>
+      <tr><td class="time">全日</td><td>港股12/14盤後資料待確認 政治局會議後弱勢格局延續</td><td class="src"><a class="src-link" href="https://www.stheadline.com/stock-market/3645103/">星島頭條</a></td><td>港股近期弱勢、政治局會議後缺乏具體穩市措施、分析師看22,000-22,500區間震盪、恒指若失守22,000恐下試21,800、科技股/內房/CXO族群為主要壓力源、短線觀察A股資金流向與人行政策。</td></tr>
+      <tr><td class="time">全日</td><td>美股重挫 港股科技族群12/15開盤恐承壓</td><td class="src"><a class="src-link" href="https://scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters">南華早報</a></td><td>美股12/14重挫加深AI融資疑慮、港股科技/半導體族群12/15開盤恐承壓、SMIC/聯想/舜宇等權值股為觀察重點、南向資金流向為多空關鍵、中港互聯互通為短線資金動能。</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 七、跨市場連動分析 ============ -->
+  <h2>七、跨市場連動分析</h2>
+  <ul class="law-list">
+    <li>美股→台股連動：美股12/14重挫（道瓊-494點/Nasdaq-1.18%/S&P500-1.15%）翻轉週五SOX+4.24%的強彈氛圍、台股12/15開盤恐面臨回測壓力、短線觀察台積電2,000元能否守穩、技術性反彈持續性受考驗、Oracle盤後財報+Nvidia 12/17財報為反彈能否成形的關鍵催化劑。</li>
+      <li>匯率連動：新台幣近期於33元附近震盪、央行12/17-18理監事會、日銀12/17-18議息、美Fed預計續鷹派、三大央行同週議息為亞幣多空關鍵、若日銀升息至1.5%+日圓走強，台幣或有跟升空間，但美Fed續鷹派則壓制整體新興亞幣。</li>
+      <li>其他連動：VIX 12/14升至24.61突破20警戒線、全球避險情緒升溫、黃金/長債受青睞、公用事業板塊單日+0.97%為典型risk-off訊號、台股資金自AI硬體撤出轉向塑化/鋼鐵/傳產之類股輪動與美股資金撤向公用事業/必需消費的防禦模式一致、顯示機構投資人全球性縮減科技股曝險。</li>
+      <li>中港連動：恒指12/11收22,227創年內新低、南向資金流向為台股資金間接參考指標、中國政治局會議缺乏具體穩市措施為亞太風險偏好壓制源、短線觀察恒生科技能否守穩3,500點。</li>
+  </ul>
+
+  <!-- ============ 八、今日總覽 ============ -->
+  <h2>八、今日總覽</h2>
+  <div class="overview">
+    <div class="mood">整體氛圍：利空（美股週一重挫壓制台股技術性反彈動能）</div>
+    <ul class="law-list">
+      <li>台股關注重點1：加權指數12/14反彈+213.78點收37,028.17短線於37,000月線附近爭奪，台積電2,000元能否守穩為多空核心、美股12/14重挫1%已翻轉12/12反彈氛圍、12/15開盤恐面臨跳空缺口壓力。</li>
+      <li>台股關注重點2：外資終結連6賣轉買249億為籌碼轉折訊號、但買超集中傳產/塑化等落後補漲族群、電子權值股未獲青睞為類股輪動、非全面樂觀、投信連2賣延續年底作帳行情告吹。</li>
+      <li>台股關注重點3：被動元件族群技術性反彈（國巨/華新科/禾伸堂），MLCC漲價題材延續至2027Q1但高階AI/車用與消費級分化、評價修復需量能配合。塑化/鋼鐵逆勢強漲為資金輪動最新方向。</li>
+      <li>美股關注重點1：Nasdaq -1.18%/S&P500 -1.15%/道瓊-494點 全面重挫、11大類股中僅3檔收紅、VIX升至24.61突破20警戒、資金明顯轉向公用事業/必需消費等防禦族群、AI融資疑慮再起+Oracle財報焦慮為賣壓源。</li>
+      <li>美股關注重點2：Oracle 12/14盤後Q2 FY27財報+Nvidia 12/17財報+Micron 12/17財報為本週AI供應鏈評價關鍵催化劑、Nvidia 10-Q揭露台灣客戶單季303億美元+1家受出口審查為台廠潛在隱憂。</li>
+      <li>風險提示1：12/17-18密集事件（美Fed紀要+美11月PPI/零售銷售+日銀議息預期升息至1.5%+台灣央行理監事會+Nvidia/Micron財報），多空關鍵壓在週中、短線反彈動能須謹慎評估、建議降低槓桿觀望為宜。</li>
+      <li>風險提示2：外資期貨空單高檔+投信連賣+美股重挫三重壓力下、37,000點月線若失守恐下探36,500/半年線、台積電跌破2,000元將引發新一輪系統性賣壓、資金管理為首要任務。</li>
+    </ul>
+  </div>
+
+  <footer class="brief-foot">
+    本簡報為資訊整理，非投資建議。「事實」與「市場預期／分析觀點」已於摘要中區分標示。<br>
+    自動產出於 2026/12/15 06:30（UTC+8）。
+  </footer>
+</body>
+</html>
