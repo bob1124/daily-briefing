@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日市場簡報｜2026/12/27</title>
+<style>
+  :root {
+    --bg: #0e1116;
+    --panel: #161b22;
+    --panel-2: #1c2230;
+    --border: #2a313c;
+    --text: #d8dee9;
+    --text-dim: #8b95a5;
+    --accent: #e8b339;
+    --up: #ff5b5b;      /* 台股慣例：紅漲 */
+    --down: #3dd68c;    /* 綠跌 */
+    --neutral: #8b95a5;
+    --mono: "SFMono-Regular", "Roboto Mono", "Noto Sans Mono", ui-monospace, monospace;
+    --serif: "Noto Serif TC", "Songti TC", serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans TC", -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.65;
+    padding: 2rem 1.2rem 4rem;
+    max-width: 920px;
+    margin: 0 auto;
+    font-size: 15px;
+  }
+  header.brief-head {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 1rem;
+    margin-bottom: 1.8rem;
+  }
+  header.brief-head .kicker {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  header.brief-head h1 {
+    font-family: var(--serif);
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin: 0.2rem 0;
+    letter-spacing: 0.02em;
+  }
+  header.brief-head .date {
+    font-family: var(--mono);
+    color: var(--text-dim);
+    font-size: 0.95rem;
+  }
+  .back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: var(--text-dim);
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+  }
+  .back-link:hover { color: var(--accent); }
+  h2 {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    margin: 2.2rem 0 0.9rem;
+    padding-left: 0.7rem;
+    border-left: 4px solid var(--accent);
+    letter-spacing: 0.02em;
+  }
+  h2 .core-tag {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    background: var(--accent);
+    color: #0e1116;
+    padding: 0.12rem 0.5rem;
+    border-radius: 3px;
+    vertical-align: middle;
+    margin-left: 0.5rem;
+    font-weight: 700;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.5rem 0 1rem;
+    font-size: 0.86rem;
+    background: var(--panel);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  th {
+    background: var(--panel-2);
+    color: var(--text-dim);
+    text-align: left;
+    padding: 0.6rem 0.7rem;
+    font-weight: 600;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.6rem 0.7rem;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+  }
+  td.time, td.num { font-family: var(--mono); white-space: nowrap; }
+  .tag { font-weight: 700; font-family: var(--mono); font-size: 0.8rem; white-space: nowrap; }
+  .tag.up { color: var(--up); }
+  .tag.down { color: var(--down); }
+  .tag.neutral { color: var(--neutral); }
+  .num.up { color: var(--up); }
+  .num.down { color: var(--down); }
+  .index-table td.num, .index-table th:not(:first-child) { text-align: right; }
+  .index-table th:not(:first-child) { padding-right: 0.9rem; }
+  .index-table td.num { padding-right: 0.9rem; }
+  td.pct { font-family: var(--mono); text-align: right; white-space: nowrap; padding-right: 0.9rem; }
+  td.pct.up { color: var(--up); }
+  td.pct.down { color: var(--down); }
+  .law-list { list-style: none; padding: 0; }
+  .law-list li {
+    padding: 0.45rem 0 0.45rem 1.2rem;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .law-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .overview {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.1rem 1.3rem;
+    margin-top: 0.5rem;
+  }
+  .overview .mood { font-family: var(--mono); font-size: 0.95rem; margin-bottom: 0.6rem; }
+  footer.brief-foot {
+    margin-top: 3rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--border);
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    line-height: 1.8;
+  }
+  .src { color: var(--text-dim); font-size: 0.8rem; }
+  a.src-link { color: var(--text-dim); text-decoration: underline dotted; }
+  a.src-link:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+  <a href="../index.html" class="back-link">← 返回歷史總覽</a>
+  <header class="brief-head">
+    <div class="kicker">Daily Market Brief</div>
+    <h1>每日市場簡報</h1>
+    <div class="date">2026/12/27（UTC+8）｜產出時間 2026/12/27 07:00</div>
+  </header>
+
+  <!-- ============ 一、台股焦點 ============ -->
+  <h2>一、台股焦點<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th><th>影響</th><th>受影響族群/標的</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>台股12/27(週日)週末休市 連3日連假末日</td><td class="src"><a class="src-link" href="https://www.cna.com.tw/news/afe/202612230013.aspx">中央社</a></td><td>12/25(週五)行憲紀念日+週末形成3天連假、12/27為連假最後一日；下個交易日為12/28(週一)，本篇以12/24(週三)最近一個交易日資料為準。</td><td class="tag neutral">中性</td><td>整體市場</td></tr>
+      <tr><td class="time">全日</td><td>台股12/24爆量反彈768.89點 站回3萬8</td><td class="src"><a class="src-link" href="https://finance.ettoday.net/news/3294168">ETtoday財經</a></td><td>加權指數收38,040.02點(+768.89/+2.06%)、成交縮至5,732.27億為近1個月新低、今年次低；電子權值股領軍收復半年線、連假前籌碼沉澱。</td><td class="tag up">利多</td><td>大盤/權值股</td></tr>
+      <tr><td class="time">全日</td><td>美中貿易休戰延長6個月至2027/7/10</td><td class="src"><a class="src-link" href="https://www.storm.mg/articles/1193983">風傳媒</a></td><td>12/23(美東)貝森特與葛里爾聯合聲明確認延長、北京證實延至2027/7/10；關稅稅率維持、中國暫緩擴大稀土管制(7種中重稀土許可制仍有效)、擴大採購美國農產品；為連假期間亞股最大利多。</td><td class="tag up">利多</td><td>電子/AI供應鏈/金融</td></tr>
+      <tr><td class="time">全日</td><td>川普AI晶片管制法態度仍為最大不確定因素</td><td class="src"><a class="src-link" href="https://technews.tw/2026/12/24/us-china-trade-truce-and-key-policy-uncertainties/">科技新報</a></td><td>美國眾議院以331票通過對中國AI晶片出口管制法案已送交川普、川普對是否簽署態度前後不一(稱「再看看」、暗示僅限制最先進晶片)、1/1前表態截止；中國揚言反制。</td><td class="tag down">利空</td><td>台積電/晶片/AI供應鏈</td></tr>
+      <tr><td class="time">全日</td><td>連假期間台股無重大基本面消息 市場靜待12/28開盤</td><td class="src"><a class="src-link" href="https://money.udn.com/money/story/5607/9231424">經濟日報</a></td><td>（市場預期：加權能否站穩38,000整數關、挑戰39,520前波高；台積電2,120元能否再挑戰2,195前波高；AI硬體三雄(鴻海/廣達/台達電)能否延續強勢）；連假期間國際變數為最大觀察重點。</td><td class="tag neutral">中性</td><td>大盤/權值股</td></tr>
+      <tr><td class="time">全日</td><td>被動元件漲價題材連假續發酵 國巨/華新科/禾伸堂</td><td class="src"><a class="src-link" href="https://www.bnext.com.tw/article/93356/passive-components-concept-stocks-taiwan-supply-chain-2026">數位時代</a></td><td>三星電機率先對OEM/ODM調漲X5R消費規格MLCC報價25-30%、村田停產低毛利料號計畫5年投資1兆日圓擴產、MLCC供需吃緊延續至2027-2028年、市調指高階品漲價續至2027Q1；國巨/華新科/禾伸堂轉單受惠。</td><td class="tag up">利多</td><td>被動元件/MLCC族群</td></tr>
+      <tr><td class="time">全日</td><td>台股12/28(週一)盤前關鍵觀察</td><td class="src"><a class="src-link" href="https://www.ctee.com.tw/news/20261224700269-439901">工商時報</a></td><td>（市場預期：外資台指期淨空單9.94萬口為籌碼面隱憂、投信連3賣月底作帳尾聲、12/28開盤量能回補為關鍵；連假期間美股半日交易+日本正常交易+港股休市為訊號來源）。</td><td class="tag neutral">中性</td><td>大盤/權值股</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 二、三大法人動向 ============ -->
+  <h2>二、三大法人動向<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>法人</th><th>買賣超(億元)</th><th>方向</th><th>備註</th></tr></thead>
+    <tbody>
+      <tr><td>外資及陸資</td><td class="num up">+252.99</td><td class="tag up">買超</td><td>12/24數據；連2日買超合計357.3億元、連假前加碼金控與電子權值</td></tr>
+      <tr><td>投信</td><td class="num down">-27.09</td><td class="tag down">賣超</td><td>12/24數據；連續第3日賣超、12月作帳行情接近尾聲、年底獲利了結</td></tr>
+      <tr><td>自營商</td><td class="num up">+20.69</td><td class="tag up">買超</td><td>12/24數據；自行買賣與避險部位配置、台指期結算配合</td></tr>
+    </tbody>
+  </table>
+  <ul class="law-list">
+    <li>12/25(週五)行憲紀念日台股休市、12/26(週六)週末休市、12/27(週日)連假末日、下個交易日為12/28(週一)；本節數據以12/24(週三)最近一個交易日為準。</li>
+    <li>外資台指期12/24淨空單為99,484口(+881口)、連2日低於10萬口關卡，籌碼結構壓力略為緩解但仍屬偏空配置；連假期間無法調整。</li>
+    <li>外資現貨連2日買超合計357.3億元、連假前卡位態勢明顯；惟期貨端維持淨空單，為「現貨買、期貨避險」的典型跨年配置組合。</li>
+    <li>投信連續第3日賣超、12月作帳行情已進入尾聲；自營商避險部位小幅加碼；12/28開盤投信是否轉買為觀察重點。</li>
+    <li>12/24成交量僅5,732.27億元為近1個月新低、今年次低，連假前量能大幅萎縮為市場特徵；12/28開盤量能能否回補至7,000億以上為關鍵指標。</li>
+  </ul>
+
+  <!-- ============ 三、權值股觀察清單 ============ -->
+  <h2>三、權值股觀察清單<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>標的</th><th>漲跌</th><th>相關消息</th><th>影響</th></tr></thead>
+    <tbody>
+      <tr><td>台積電(2330)</td><td class="num up">+55(+2.66%)</td><td>12/24收2,120元、領軍反彈收復半年線；連假期間川普AI晶片管制法態度仍為最大變數、ADR 12/26美股休市無最新報價；高層12月下旬以357-375美元加碼ADR逾80萬美元為罕見訊號。</td><td class="tag up">利多</td></tr>
+      <tr><td>聯發科(2454)</td><td class="num up">+5(+0.14%)</td><td>12/24收3,515元、盤中一度大漲尾盤吐回全部漲幅、相對弱勢；連假期間無新消息、12/28開盤能否跟上大盤反彈為觀察。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>鴻海(2317)</td><td class="num up">+5.5(+2.51%)</td><td>12/24收225元、投信連7買加碼、AI伺服器與輝達GB300出貨題材延續；連假期間川普對AI管制態度為最大變數、美AI基建資本支出續為主要驅動。</td><td class="tag up">利多</td></tr>
+      <tr><td>廣達(2382)</td><td class="num up">+2.24%</td><td>12/24反彈2.24%、AI伺服器ODM雙雄題材延續；連假期間無新消息、12/28開盤能否延續強勢為觀察。</td><td class="tag up">利多</td></tr>
+      <tr><td>國巨(2327)</td><td class="num up">強勢</td><td>MLCC漲價龍頭、三星電機X5R漲價25-30%+村田1兆日圓擴產計畫；市調指高階MLCC漲價續至2027Q1；為被動元件類股最大受惠標的。</td><td class="tag up">利多</td></tr>
+      <tr><td>華新科(2492)</td><td class="num up">強勢</td><td>MLCC第二大受惠、12月初三度漲停；三星電機拒降價+村田停產低毛利料號雙重題材續燒；轉單效應預計延續至2027。</td><td class="tag up">利多</td></tr>
+      <tr><td>禾伸堂(3026)</td><td class="num up">強勢</td><td>12/17因村田1兆日圓擴產計畫率先漲停368.5元、先前曾跌破300元；MLCC供不應求題材為主要驅動、為被動元件族群最強勢標的之一。</td><td class="tag up">利多</td></tr>
+      <tr><td>信昌電(6173)</td><td class="num up">強勢</td><td>被動元件中小型股、12月初連續漲停、跟隨國巨/華新科/禾伸堂三雄輪漲；MLCC漲價題材受惠。</td><td class="tag up">利多</td></tr>
+      <tr><td>台達電(2308)</td><td class="num up">+4.55%</td><td>12/24重返千元大關、AI電源與散熱題材續燒；與鴻海/廣達並列AI硬體三雄；連假期間美AI基建題材續為主要驅動。</td><td class="tag up">利多</td></tr>
+      <tr><td>奇鋐(3017)</td><td class="num up">題材續燒</td><td>散熱雙雄之一、AI伺服器散熱需求強勁；與雙鴻並列題材族群；美AI資本支出為主要觀察。</td><td class="tag up">利多</td></tr>
+      <tr><td>雙鴻(3324)</td><td class="num up">題材續燒</td><td>散熱雙雄之二、液冷散熱布局積極；AI伺服器散熱市場滲透率提升；連假期間無新消息。</td><td class="tag up">利多</td></tr>
+      <tr><td>光寶科(2301)</td><td class="num up">PCB題材</td><td>電源與PCB族群、AI基建受惠；川普若否決晶片管制法將為PCB/散熱股利多。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>金像電(2368)</td><td class="num up">PCB題材</td><td>AI伺服器PCB族群、CCL題材延續；12/24隨大盤反彈、連假期間無新消息。</td><td class="tag neutral">中性</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 四、美股焦點 ============ -->
+  <h2>四、美股焦點（可複委託操作）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th><th>影響</th><th>對台股連動</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>美股12/25(週五)耶誕節休市 12/26(週六)週末休市</td><td class="src"><a class="src-link" href="https://vufine.com/stock-market-today-december-25-2026/">VuFine</a></td><td>紐約證交所與Nasdaq 12/25因耶誕節休市、美國債市亦休市；12/28(週一)重啟全日交易；本篇以12/24(週四)耶誕夜半日交易為最近一個美股交易日。</td><td class="tag neutral">中性</td><td>整體市場</td></tr>
+      <tr><td class="time">13:00</td><td>美股12/24耶誕夜半日交易 道瓊重返50,000</td><td class="src"><a class="src-link" href="https://dailyletter.us/story/dow-rises-432-69-points-50539-15-christmas-eve-close-s-p-500-gains-0-71-percent">Daily Letter</a></td><td>道瓊收50,539.15(+432.69/+0.86%)、S&P 500收7,430.93(+52.49/+0.71%)為11/13以來新高、Nasdaq收25,187.15(+158.2/+0.63%)；三大指數連2日收紅、周線收紅。</td><td class="tag up">利多</td><td>台股權值股/AI供應鏈</td></tr>
+      <tr><td class="time">13:00</td><td>費半SOX逆勢收黑 川普AI管制陰影</td><td class="src"><a class="src-link" href="https://indexes.nasdaqomx.com/Index/History/SOX">Nasdaq OMX</a></td><td>費半SOX收9,743.25(-88.01/-0.90%)、當週累跌4.4%為年末最弱；川普對AI晶片管制法態度為「再看看」顧慮重挫晶片股、暗示僅限制最先進晶片為微利多；1/1前表態截止為最大變數。</td><td class="tag down">利空</td><td>台積電/聯發科/晶片供應鏈</td></tr>
+      <tr><td class="time">全日</td><td>S&P 500十一類股連2日全綠 2016年以來首例</td><td class="src"><a class="src-link" href="https://closinglook.substack.com/p/all-11-sectors-green-on-christmas">ClosingLook</a></td><td>12/24 S&P 500連2日所有11類股全紅、為2016年以來首例；88%個股收紅、438檔上漲創全年最多、通訊服務+1.21%領漲(Meta/Alphabet)；耶誕老人行情啟動訊號。</td><td class="tag up">利多</td><td>台股權值股/AI/金融</td></tr>
+      <tr><td class="time">全日</td><td>台積電ADR 12/24 無最新收盤 連假前溢價縮窄</td><td class="src"><a class="src-link" href="https://news.tvbs.com.tw/money/4069597">TVBS</a></td><td>12/22-23 ADR跌逾3%、對台股溢價縮窄；高層12月下旬以357-375美元加碼ADR逾80萬美元為罕見內部買盤訊號；12/28美股恢復交易為首要觀察。</td><td class="tag neutral">中性</td><td>台積電/半導體</td></tr>
+      <tr><td class="time">全日</td><td>美中貿易休戰延長6個月至2027/7/10</td><td class="src"><a class="src-link" href="https://rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/">自由亞洲</a></td><td>12/23(美東)美中雙方宣布休戰延長半年至2027/7/10、關稅稅率維持、中國暫緩擴大稀土管制、擴大採購美國農產品；與9月延長2個月(至2027/1/10)相比為更長期安排。</td><td class="tag up">利多</td><td>電子/台積電/AI供應鏈</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 四之二、美股指數與板塊動向 ============ -->
+  <h2>美股指數與板塊動向<span class="core-tag">CORE</span></h2>
+  <table class="index-table">
+    <thead><tr><th>指數</th><th>收盤</th><th>漲跌</th><th>漲跌幅</th></tr></thead>
+    <tbody>
+      <tr><td>道瓊工業指數</td><td class="num">50,539.15</td><td class="num up">+432.69</td><td class="pct up">+0.86%</td></tr>
+      <tr><td>S&amp;P 500</td><td class="num">7,430.93</td><td class="num up">+52.49</td><td class="pct up">+0.71%</td></tr>
+      <tr><td>那斯達克綜合指數</td><td class="num">25,187.15</td><td class="num up">+158.20</td><td class="pct up">+0.63%</td></tr>
+      <tr><td>費城半導體指數(SOX)</td><td class="num">9,743.25</td><td class="num down">-88.01</td><td class="pct down">-0.90%</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>板塊（GICS）</th><th>漲跌幅</th><th>表現</th><th>當日驅動/備註</th></tr></thead>
+    <tbody>
+      <tr><td>資訊科技</td><td class="pct up">+0.42%</td><td class="tag up">上漲</td><td>類股全紅但費半SOX逆勢收黑-0.90%，軟體與平台股支撐指數、晶片股為最大拖累；川普AI管制態度為最大隱憂</td></tr>
+      <tr><td>通訊服務</td><td class="pct up">+1.21%</td><td class="tag up">領漲</td><td>Meta、Alphabet領軍、AI廣告與雲端題材延續；為當日最強勢板塊</td></tr>
+      <tr><td>非必需消費</td><td class="pct up">+0.65%</td><td class="tag up">上漲</td><td>Amazon與零售股連假前最後交易日補漲、聖誕消費旺季表現穩健</td></tr>
+      <tr><td>必需消費</td><td class="pct up">+0.55%</td><td class="tag up">上漲</td><td>防禦屬性受青睞、連假前避險需求支撐</td></tr>
+      <tr><td>能源</td><td class="pct up">+1.00%</td><td class="tag up">領漲</td><td>原油價格回升、地緣政治溢價(俄烏/中東)、能源為2026年YTD最強板塊(+38-40%)</td></tr>
+      <tr><td>金融</td><td class="pct up">+0.60%</td><td class="tag up">上漲</td><td>美中貿易休戰延長利多、銀行股與保險股普遍收紅</td></tr>
+      <tr><td>醫療保健</td><td class="pct up">+0.78%</td><td class="tag up">上漲</td><td>防禦性配置、生技與大藥廠穩健；年末資金輪動受惠</td></tr>
+      <tr><td>工業</td><td class="pct up">+0.65%</td><td class="tag up">上漲</td><td>美中貿易休戰延長利多、資本財與航空國防類股普遍收紅</td></tr>
+      <tr><td>原物料</td><td class="pct up">+0.70%</td><td class="tag up">上漲</td><td>中國稀土管制暫緩擴大、基本金屬與化工類股受惠</td></tr>
+      <tr><td>不動產</td><td class="pct up">+1.19%</td><td class="tag up">領漲</td><td>REITs類股為當日第二強、利率預期回落支撐、連假前資金流入</td></tr>
+      <tr><td>公用事業</td><td class="pct up">+0.25%</td><td class="tag up">上漲</td><td>防禦性配置、電力需求題材(AI資料中心)持續；當日表現相對落後</td></tr>
+    </tbody>
+  </table>
+  <ul class="law-list">
+    <li>12/24當日S&P 500所有11類股全紅、連2日為2016年以來首例，耶誕老人行情啟動、通訊服務(+1.21%)、不動產(+1.19%)、能源(+1.00%)、健康保健(+0.78%)為領漲四大板塊；資訊科技雖收紅但費半SOX逆勢-0.90%為當日最大警訊。</li>
+    <li>資訊科技板塊週線跌0.42%為11大板塊中最弱、SOX當週累跌4.4%，主因川普AI晶片管制法態度不明；台股電子權值股(台積電/聯發科/AI硬體三雄)與費半SOX連動係數歷來約0.7-0.8，若12/26(週一)美股恢復交易後SOX延續跌勢，12/28台股電子權值可能承壓；反之若川普明確否決管制法、SOX強力反彈，台積電2,120元與加權38,000整數關有望再向上挑戰前波高2,195與39,520。</li>
+    <li>能源板塊YTD(2026年)約+38-40%為最強板塊、資訊科技YTD僅+8-12%相對落後；年底資金輪動偏向落後補漲題材(金融/能源/不動產)，為2027年初資金布局方向觀察重點。</li>
+  </ul>
+
+  <!-- ============ 五、日本（參考） ============ -->
+  <h2>五、日本（參考）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th></tr></thead>
+    <tbody>
+      <tr><td class="time">13:00</td><td>日經225 12/25(週五)收60,245.04(-370.35/-0.61%)</td><td class="src"><a class="src-link" href="https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-0-61-prozent-lower-at-60-245-04-on-friday/70701163">Ad-hoc News</a></td><td>日股12/25正常交易、科技股與半導體股為主要拖累、下跌股134檔多於上漲股88檔；美國半導體股下跌與AI晶片管制收緊壓力傳導、薄弱假期交易放大跌幅。</td></tr>
+      <tr><td class="time">全日</td><td>USD/JPY逼近162關 干預臨界點</td><td class="src"><a class="src-link" href="https://finimize.com/content/nikkei-jumps-as-us-chip-stocks-lift-sentiment">Finimize</a></td><td>美元兌日圓逼近162關卡、BOJ政策利率1.5%(9月升至1.25%、另有一次升至1.5%)；日本央行多次口頭干預、美財長貝森特警告勿押注日圓貶勢；為日經短線最大干預風險。</td></tr>
+      <tr><td class="time">全日</td><td>村田5年投資1兆日圓擴產MLCC</td><td class="src"><a class="src-link" href="https://www.bnext.com.tw/article/93356/passive-components-concept-stocks-taiwan-supply-chain-2026">數位時代</a></td><td>村田宣布5年投資1兆日圓(約67億美元)擴產MLCC、對應AI伺服器與車用電子需求、同時停產低毛利料號；為台股被動元件國巨/華新科/禾伸堂轉單與漲價題材主要外部驅動。</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 六、香港（參考） ============ -->
+  <h2>六、香港（參考）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>港股12/25(週五)耶誕節休市 12/26(週六)週末休市</td><td class="src"><a class="src-link" href="https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-24/doc-inkfezpy1311689.shtml">新浪財經</a></td><td>香港公眾假期(聖誕節+節禮日)+週末休市3日、下個交易日為12/29(週二)；本篇以12/24(週三)最近一個交易日資料為準。</td></tr>
+      <tr><td class="time">全日</td><td>恒指12/24收22,697.41(+104.94/+0.46%)</td><td class="src"><a class="src-link" href="https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-24/doc-inkfezpy1311689.shtml">新浪財經</a></td><td>恒生指數收22,697.41(+104.94/+0.46%)、恒生科技指數收3,621.78(+0.81%)；內銀股活躍、應用軟件板塊走強、機器人與AI應用領漲；凱樂士暴漲32%。</td></tr>
+      <tr><td class="time">全日</td><td>美中貿易休戰延長利多港股共振</td><td class="src"><a class="src-link" href="https://rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/">自由亞洲</a></td><td>12/23美中宣布貿易休戰延長至2027/7/10、關稅維持+稀土放寬+農產品採購；為港股12/24反彈主要外部支撐、12/29復市後能否延續為觀察。</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 七、跨市場連動分析 ============ -->
+  <h2>七、跨市場連動分析</h2>
+  <ul class="law-list">
+    <li>【美股→台股】連假期間美股12/25休市、12/26週末休市、12/28(週一)恢復全日交易，台股12/28開盤將直接反映美股3日累積變動與川普AI晶片管制法最新態度；費半SOX當週累跌4.4%為台積電與電子權值最大警訊，但S&P 500十一類股連2日全紅為耶誕老人行情啟動利多，兩股力量交鋒為12/28開盤最大變數。</li>
+    <li>【匯率】美元指數強勢推升USD/JPY逼近162關干預臨界點、BOJ政策利率1.5%已達31年高；新台幣12/24隨外資買超升值，連假期間無交易無匯價，12/28開盤若日圓觸發干預或美元指數回落，新台幣有升值壓力，對台股為中性偏多(外資續匯入誘因)。</li>
+    <li>【AI供應鏈】美中貿易休戰延長至2027/7/10為亞洲電子股共振利多(關稅維持+稀土放寬+農產品採購)，但川普AI晶片管制法1/1前表態截止為最大對沖變數；村田1兆日圓擴產MLCC計畫為台股被動元件族群(國巨/華新科/禾伸堂)中長期漲價題材的主要外部驅動。</li>
+    <li>【資金輪動】美股2026年YTD能源(+38-40%)、通訊服務、金融、不動產領先，資訊科技相對落後(+8-12%)；年底資金輪動偏向落後補漲題材，台股電子權值股2027年初是否延續強勢需觀察美股資訊科技板塊能否擺脫週線弱勢。</li>
+  </ul>
+
+  <!-- ============ 八、今日總覽 ============ -->
+  <h2>八、今日總覽</h2>
+  <div class="overview">
+    <div class="mood">整體氛圍：中性</div>
+    <ul class="law-list">
+      <li>【台股】12/27(週日)連假末日無交易、12/28(週一)開盤為關鍵；首要觀察加權能否站穩38,000整數關並挑戰39,520前波高、台積電2,120元能否再挑戰2,195前波高。</li>
+      <li>【台股】AI硬體三雄(鴻海/廣達/台達電)能否延續強勢、被動元件漲價題材(國巨/華新科/禾伸堂/信昌電)是否擴散為12/28次要觀察；外資台指期淨空單9.94萬口為籌碼面隱憂。</li>
+      <li>【台股】量能回補為最關鍵指標：12/24僅5,732億為近1個月低點，12/28若量能無法回補至7,000億以上則反彈持續性存疑。</li>
+      <li>【美股】12/28(週一)恢復全日交易為連假後首要觀察窗口：費半SOX能否從9,743止跌反彈、通訊服務與不動產領漲格局是否延續、川普AI晶片管制法態度是否明朗(1/1前表態截止)。</li>
+      <li>【美股】S&P 500十一類股連2日全紅為耶誕老人行情啟動訊號、2016年以來首例；資訊科技週線-0.42%為11大板塊最弱為最大對沖隱憂。</li>
+      <li>【風險】連假期間地緣政治與匯率變數為最大不確定因素：USD/JPY 162關干預風險、美中科技戰升溫可能、北京反制晶片管制動作、俄烏/中東地緣風險。</li>
+      <li>【風險】川普AI晶片管制法1/1前表態截止為政策面關鍵風險，若川普簽署嚴格版本法案則台積電/聯發科/晶片供應鏈短線將承壓；若否決或簽署寬鬆版本則為利多。</li>
+    </ul>
+  </div>
+
+  <footer class="brief-foot">
+    本簡報為資訊整理，非投資建議。「事實」與「市場預期／分析觀點」已於摘要中區分標示。<br>
+    自動產出於 2026/12/27 07:00（UTC+8）。
+  </footer>
+</body>
+</html>
