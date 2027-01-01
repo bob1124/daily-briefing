@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日市場簡報｜2027/01/02</title>
+<style>
+  :root {
+    --bg: #0e1116;
+    --panel: #161b22;
+    --panel-2: #1c2230;
+    --border: #2a313c;
+    --text: #d8dee9;
+    --text-dim: #8b95a5;
+    --accent: #e8b339;
+    --up: #ff5b5b;      /* 台股慣例：紅漲 */
+    --down: #3dd68c;    /* 綠跌 */
+    --neutral: #8b95a5;
+    --mono: "SFMono-Regular", "Roboto Mono", "Noto Sans Mono", ui-monospace, monospace;
+    --serif: "Noto Serif TC", "Songti TC", serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Noto Sans TC", -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.65;
+    padding: 2rem 1.2rem 4rem;
+    max-width: 920px;
+    margin: 0 auto;
+    font-size: 15px;
+  }
+  header.brief-head {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 1rem;
+    margin-bottom: 1.8rem;
+  }
+  header.brief-head .kicker {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  header.brief-head h1 {
+    font-family: var(--serif);
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin: 0.2rem 0;
+    letter-spacing: 0.02em;
+  }
+  header.brief-head .date {
+    font-family: var(--mono);
+    color: var(--text-dim);
+    font-size: 0.95rem;
+  }
+  .back-link {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: var(--text-dim);
+    text-decoration: none;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+  }
+  .back-link:hover { color: var(--accent); }
+  h2 {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    margin: 2.2rem 0 0.9rem;
+    padding-left: 0.7rem;
+    border-left: 4px solid var(--accent);
+    letter-spacing: 0.02em;
+  }
+  h2 .core-tag {
+    font-family: var(--mono);
+    font-size: 0.62rem;
+    letter-spacing: 0.15em;
+    background: var(--accent);
+    color: #0e1116;
+    padding: 0.12rem 0.5rem;
+    border-radius: 3px;
+    vertical-align: middle;
+    margin-left: 0.5rem;
+    font-weight: 700;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.5rem 0 1rem;
+    font-size: 0.86rem;
+    background: var(--panel);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  th {
+    background: var(--panel-2);
+    color: var(--text-dim);
+    text-align: left;
+    padding: 0.6rem 0.7rem;
+    font-weight: 600;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  td {
+    padding: 0.6rem 0.7rem;
+    border-top: 1px solid var(--border);
+    vertical-align: top;
+  }
+  td.time, td.num { font-family: var(--mono); white-space: nowrap; }
+  .tag { font-weight: 700; font-family: var(--mono); font-size: 0.8rem; white-space: nowrap; }
+  .tag.up { color: var(--up); }
+  .tag.down { color: var(--down); }
+  .tag.neutral { color: var(--neutral); }
+  .num.up { color: var(--up); }
+  .num.down { color: var(--down); }
+  .index-table td.num, .index-table th:not(:first-child) { text-align: right; }
+  .index-table th:not(:first-child) { padding-right: 0.9rem; }
+  .index-table td.num { padding-right: 0.9rem; }
+  td.pct { font-family: var(--mono); text-align: right; white-space: nowrap; padding-right: 0.9rem; }
+  td.pct.up { color: var(--up); }
+  td.pct.down { color: var(--down); }
+  .law-list { list-style: none; padding: 0; }
+  .law-list li {
+    padding: 0.45rem 0 0.45rem 1.2rem;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .law-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .overview {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.1rem 1.3rem;
+    margin-top: 0.5rem;
+  }
+  .overview .mood { font-family: var(--mono); font-size: 0.95rem; margin-bottom: 0.6rem; }
+  footer.brief-foot {
+    margin-top: 3rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--border);
+    color: var(--text-dim);
+    font-size: 0.78rem;
+    line-height: 1.8;
+  }
+  .src { color: var(--text-dim); font-size: 0.8rem; }
+  a.src-link { color: var(--text-dim); text-decoration: underline dotted; }
+  a.src-link:hover { color: var(--accent); }
+</style>
+</head>
+<body>
+  <a href="../index.html" class="back-link">← 返回歷史總覽</a>
+  <header class="brief-head">
+    <div class="kicker">Daily Market Brief</div>
+    <h1>每日市場簡報</h1>
+    <div class="date">2027/01/02（UTC+8）｜產出時間 2027/01/02 07:00</div>
+  </header>
+
+  <!-- ============ 一、台股焦點 ============ -->
+  <h2>一、台股焦點<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th><th>影響</th><th>受影響族群/標的</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>台股元旦連假休市第2日（1/1-1/3連休3日）、1/4（週一）開紅盤</td><td class="src"><a class="src-link" href="https://news.tvbs.com.tw/money/4071579">TVBS</a></td><td>台股元旦休市3天，1/4（週一）恢復交易為2027年首個交易日；12/31封關日台指期夜盤跨日結算報38,366點（-509點/-1.31%）預示開盤壓力沉重。</td><td class="tag down">利空</td><td>加權指數／大盤</td></tr>
+      <tr><td class="time">03:00</td><td>台指期夜盤12/31深夜重挫509點、台積電ADR同步走弱</td><td class="src"><a class="src-link" href="https://finance.ettoday.net/news/3298104">ETtoday</a></td><td>台指期夜盤12/31晚間跨日結算下跌509點（-1.31%）收38,366點、盤中高低震盪976點（高39,041／低38,065），反映美股封關連4黑＋伊朗地緣升溫雙重利空；台積電ADR收$339.09（-0.67%）折合台股約2,310元維持4.4%溢價。</td><td>台指期夜盤重挫、ADR溢價收斂為1/4開盤風向球</td><td class="tag down">利空</td><td>期貨／台積電（2330）／大盤</td></tr>
+      <tr><td class="time">全日</td><td>新台幣12/31封關收33.088元創23年新低、全年貶4.99%</td><td class="src"><a class="src-link" href="https://udn.com/news/story/7239/9973440">聯合報</a></td><td>新台幣兌美元12/31貶3.8分收33.088元為2003年以來封關新低、全年累計貶值1.65元（-4.99%）；上半年曾升至31字頭、下半年美元轉強+外資獲利了結匯出為主因、市場預期短線33-33.3元整理。</td><td>利多出口電子股（台積電/鴻海/廣達/聯發科ADR折價收斂）</td><td class="tag up">利多</td><td>出口電子股（2330/2317/2382/2454）</td></tr>
+      <tr><td class="time">全日</td><td>台積電2027年1月7日發放2026 Q3現金股利1,815.2億元居上市櫃之冠</td><td class="src"><a class="src-link" href="https://money.udn.com/money/story/5607/9975453">經濟日報</a></td><td>台積電2330將於1/7發放股利1,815.2億元、聯發科2454亦將發放393.2億元排名第二；合計28家上市櫃公司於農曆封關（2/1）前發放現金股利約2,400億元為市場資金面利多支撐。</td><td>利多權值股題材與現金流入</td><td class="tag up">利多</td><td>台積電（2330）／聯發科（2454）／高息股</td></tr>
+      <tr><td class="time">全日</td><td>台積電法說會2027年1月14日開跑、美系外資目標價3,088元（熊1,700／牛3,720）</td><td class="src"><a class="src-link" href="https://news.tvbs.com.tw/money/4072593">TVBS</a></td><td>台積電將於1/14舉行法說會為2027年開年首場重量級指標；美系外資重申資本支出不變、毛利率維持60%以上，但設備短缺可能限制產能、預估2027營收年增34%低於市場共識。（市場預期：法說期間股價波動放大）</td><td>中期利多、但法說後恐賣出事實</td><td class="tag neutral">中性</td><td>台積電（2330）／半導體族群</td></tr>
+      <tr><td class="time">全日</td><td>外資2026年賣超3.5兆元創歷史紀錄、法人預估1月可能回流</td><td class="src"><a class="src-link" href="https://udn.com/news/story/7251/9974079">經濟日報</a></td><td>外資2026年全年累計賣超台股約3.5兆元創單一年度歷史新高、外資台指期淨空單收盤仍達102,910口高位；但法人觀察過去外資1月多有回補動能，永豐投顧預估2027年指數區間37,000-41,000點。（市場預期：1月若回補為首季反彈動能）</td><td>中期利多但籌碼面仍偏空</td><td class="tag neutral">中性</td><td>權值股／大盤</td></tr>
+      <tr><td class="time">全日</td><td>伊朗地緣升溫、川普考慮再度軍事行動推升油價至$90.33</td><td class="src"><a class="src-link" href="https://finance.ettoday.net/news/3298104">ETtoday</a></td><td>川普12/31表態「Nothing imminent, but Iran is misbehaving」市場解讀為潛在軍事行動升溫、霍爾木茲海峽攻擊累計22艘船隻；Brent 12/31單日+7.1%收$90.33、WTI +5.9%收$80.87；利多台塑四寶/塑化族群、利空航運與電子出口成本。</td><td>利多塑化原油、利空電子出口</td><td class="tag neutral">中性</td><td>台塑四寶／塑化／航運／電子出口</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 二、三大法人動向 ============ -->
+  <h2>二、三大法人動向<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>法人</th><th>買賣超(億元)</th><th>方向</th><th>備註</th></tr></thead>
+    <tbody>
+      <tr><td>外資</td><td class="num down">-214.71</td><td class="tag down">賣超</td><td>12/31封關日賣超（2026年全年累計賣超約3.5兆元創歷史紀錄）</td></tr>
+      <tr><td>投信</td><td class="num down">-18.73</td><td class="tag down">賣超</td><td>年底作帳動能收斂、轉為減碼</td></tr>
+      <tr><td>自營商</td><td class="num up">+19.30</td><td class="tag up">買超</td><td>自營避險與造市需求為主、小幅買超</td></tr>
+      <tr><td>合計</td><td class="num down">-214.14</td><td class="tag down">賣超</td><td>三大法人12/31合計賣超214.14億元為封關日賣壓集中</td></tr>
+    </tbody>
+  </table>
+  <ul class="law-list">
+    <li>外資台指期淨空單12/31收盤降至102,910口（較前日-1,642口）、仍維持10萬口之上為1/4開盤籌碼面最大隱憂；淨空單10萬口高位為自2025年第二季以來少見水位。</li>
+    <li>外資2026年全年累計賣超3.5兆元創單一年度紀錄高點、其中台積電賣超125.46萬張居個股賣超王；2027年元月若見外資回補為最重要的多頭訊號。</li>
+    <li>三大法人合計賣超214.14億元為年底作帳收斂＋封關日了結獲利集中釋放、投信同步減碼顯示資金面防禦性偏強。</li>
+    <li>台指期夜盤12/31晚間跨日結算已大跌509點收38,366（較現貨收盤38,835折價469點）、反映外資期貨端仍偏空；1/4開盤若現貨向夜盤靠攏將考驗38,000整數關支撐。</li>
+  </ul>
+
+  <!-- ============ 三、權值股觀察清單 ============ -->
+  <h2>三、權值股觀察清單<span class="core-tag">CORE</span></h2>
+  <table>
+    <thead><tr><th>標的</th><th>漲跌</th><th>相關消息</th><th>影響</th></tr></thead>
+    <tbody>
+      <tr><td>台積電（2330）</td><td class="num down">休市</td><td>12/31封關收2,150（-25/-1.15%）、2026全年+38.71%市值增15.6兆元為個股漲點王；ADR 12/31收$339.09（-0.67%）折合台股約2,310元維持4.4%溢價、1/14法說會為開年最大觀察點。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>聯發科（2454）</td><td class="num down">休市</td><td>12/31封關收3,740（+20/+0.54%）逆勢收紅、2026全年+161.5%為權值股漲幅王；CES 2027（1/6-1/9）Nvidia RTX Spark N1X合作晶片為觀察重點、1/7發放股利393.2億元。</td><td class="tag up">利多</td></tr>
+      <tr><td>鴻海（2317）</td><td class="num down">休市</td><td>12/31封關收224.5（-1/-0.44%）、2026全年-2.6%落後大盤；Blackwell對中出口管制1/1正式生效為AI伺服器組裝業務變數、市場關注2027年承接TPU代工新單動能。</td><td class="tag down">利空</td></tr>
+      <tr><td>廣達（2382）</td><td class="num down">休市</td><td>12/31封關收283.5（-5.5/-1.90%）、2026全年+4.2%；AI伺服器出貨動能與Blackwell管制影響為2027觀察重點、投信連買＋外資本週連賣為籌碼面分歧。</td><td class="tag down">利空</td></tr>
+      <tr><td>台達電（2308）</td><td class="num down">休市</td><td>AI兆瓦級供電+液冷方案續為題材、12月底重返千元大關；Blackwell B200供電架構全面升級為長線利多、但終端出貨節奏受美中管制牽動。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>國巨（2327）</td><td class="num down">休市</td><td>被動元件三雄之一、2026全年+44.6%；MLCC 0603通用型漲價逾九成+AI MLCC用量翻15倍為中期多頭主軸、但花旗目標價由1,000元砍至400元顯示漲價速度分歧。</td><td class="tag up">利多</td></tr>
+      <tr><td>華新科（2492）</td><td class="num down">休市</td><td>被動元件三雄、2026全年+86.3%；11月營收年增54%、AI伺服器用MLCC需求強勁、村田1兆日圓擴產MLCC為外部供需驅動；法人看高階MLCC供不應求至2027Q3。</td><td class="tag up">利多</td></tr>
+      <tr><td>禾伸堂（3026）</td><td class="num down">休市</td><td>被動元件三雄、2026全年+204.4%為族群漲幅王；AI應用MLCC轉單+高階利基型被動元件為題材、股價自前高拉回逾6成後技術面修正充分。</td><td class="tag up">利多</td></tr>
+      <tr><td>華新（1605）</td><td class="num down">休市</td><td>華新科母公司、集團內被動元件與不鏽鋼事業雙引擎；AI資料中心基礎建設用電纜需求為2027年成長題材。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>奇力新（2456）</td><td class="num down">休市</td><td>電感與被動元件廠、國巨集團旗下；AI伺服器用電感元件需求強勁、車用與消費性電子雙軌並進。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>凱美（5317）</td><td class="num down">休市</td><td>被動元件中小型股、鋁質電解電容為主；受惠於AI電源供應器用電容需求升溫。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>聚鼎（6224）</td><td class="num down">休市</td><td>高分子PTC保護元件與散熱基板、AI伺服器散熱需求持續、2026下半年營收動能穩定。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>興勤（2428）</td><td class="num down">休市</td><td>熱敏電阻與溫度保護元件、AI伺服器與電動車熱管理應用為長線驅動。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>佳邦（6284）</td><td class="num down">休市</td><td>積層陶瓷EMI濾波器、小型化與5G通訊應用；AI邊緣運算設備小型化需求帶動。</td><td class="tag neutral">中性</td></tr>
+      <tr><td>蜜望實（8043）</td><td class="num down">休市</td><td>被動元件通路商（國巨/TDK/TE代理）、營收結構受終端需求景氣循環影響。</td><td class="tag neutral">中性</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 四、美股焦點 ============ -->
+  <h2>四、美股焦點（可複委託操作）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th><th>影響</th><th>對台股連動</th></tr></thead>
+    <tbody>
+      <tr><td class="time">04:00</td><td>美股12/31封關連4黑、S&P 500全年+6.14%為2022年來最弱</td><td class="src"><a class="src-link" href="https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html">Yahoo Finance</a></td><td>美股2026封關日連跌4天為1996年以來最差年終、四大指數全面收黑；S&P 500全年+6.14%/Nasdaq +5.38%/Dow +3.03%/SOX費半全年約+4%，S&P 500創2022年以來最弱年度表現。</td><td class="tag down">利空</td><td>台股電子權值股（台積電/聯發科/鴻海/廣達）</td></tr>
+      <tr><td class="time">全日</td><td>伊朗地緣升溫、Brent原油單日+7.1%至$90.33</td><td class="src"><a class="src-link" href="https://www.freepressjournal.in/business/brent-surges-over-7-as-trump-weighs-fresh-military-strikes-on-iran">Free Press Journal</a></td><td>川普考慮對伊朗發動新一輪軍事行動、霍爾木茲海峽攻擊累計22艘船隻；Brent 12/31單日+7.1%收$90.33、WTI +5.9%收$80.87；英國撤回伊朗大使館人員；2026年Brent全年+48%/WTI +41%為2021年以來最大年漲。</td><td class="tag up">利多能源／利空電子</td><td>台塑四寶／塑化利多、電子出口成本壓力</td></tr>
+      <tr><td class="time">全日</td><td>Blackwell對中出口管制2027/1/1正式生效、出口管制現代化法案上路</td><td class="src"><a class="src-link" href="https://geekiki.com/blog/lei-eua-export-controls-modernization-act-2027-nvidia-b200-amd-mi350x-china?lang=en">Geekiki</a></td><td>《出口管制現代化法案》2027/1/1正式生效、Nvidia B200與AMD MI350X等頂級AI晶片對中出口許可全面拒絕；H200等次階晶片需事前通知國會15天並設銷美50%銷售額上限；北京外交部揚言反制、稀土管制擴大為最大觀察點。</td><td class="tag down">利空</td><td>AI伺服器供應鏈（鴻海/廣達/緯創/和碩/台積電）</td></tr>
+      <tr><td class="time">全日</td><td>CES 2027 1/6-1/9於拉斯維加斯舉辦、黃仁勳1/5傳於Fontainebleau舉辦爐邊談話</td><td class="src"><a class="src-link" href="https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/">TrendForce</a></td><td>CES 2027（1/6-1/9）為科技業開年大秀、黃仁勳可能1/5於Fontainebleau Hotel就AI伺服器租賃模式、Physical AI（機器人/自駕）、Vera CPU發表演說；GIGABYTE將展出採用NVIDIA/MediaTek合作RTX Spark N1X的AI TOP AERO迷你電腦。</td><td class="tag up">利多</td><td>AI硬體/半導體族群、聯發科（2454）</td></tr>
+      <tr><td class="time">全日</td><td>Nvidia 2026全年-27.7%、市值蒸發2.52兆美元為年度最大輸家</td><td class="src"><a class="src-link" href="https://finance.biggo.com/news/a6a0f680-1bda-4722-8e6b-2cf95d4fe4d2">BigGo Finance</a></td><td>Nvidia 2026全年下跌約27.7%、市值蒸發2.52兆美元為個股最大輸家；AI投資回報疑慮+出口管制+估值修正三大因素；台積電ADR全年下跌約7%但維持封關4.4%溢價、反映供應鏈基本面仍強於晶片設計端。</td><td class="tag down">利空</td><td>AI概念股、半導體設計（聯發科）</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 四之二、美股指數與板塊動向 ============ -->
+  <h2>美股指數與板塊動向<span class="core-tag">CORE</span></h2>
+  <table class="index-table">
+    <thead><tr><th>指數</th><th>收盤</th><th>漲跌</th><th>漲跌幅</th></tr></thead>
+    <tbody>
+      <tr><td>道瓊工業指數</td><td class="num">49,520.78</td><td class="num down">-441.73</td><td class="pct down">-0.90%</td></tr>
+      <tr><td>S&amp;P 500</td><td class="num">7,265.61</td><td class="num down">-65.83</td><td class="pct down">-0.90%</td></tr>
+      <tr><td>那斯達克綜合指數</td><td class="num">24,493.17</td><td class="num down">-236.65</td><td class="pct down">-0.96%</td></tr>
+      <tr><td>費城半導體指數（SOX）</td><td class="num">9,307.19</td><td class="num down">-184.16</td><td class="pct down">-1.94%</td></tr>
+    </tbody>
+  </table>
+  <table>
+    <thead><tr><th>板塊（GICS）</th><th>漲跌幅</th><th>表現</th><th>當日驅動/備註</th></tr></thead>
+    <tbody>
+      <tr><td>資訊科技</td><td class="pct down">-1.28%</td><td class="tag down">領跌</td><td>Nvidia-2.46%/Micron-2%/Blackwell對中出口管制1/1生效三大利空疊加；XLK全年約+6.7%但Q4下跌16.5%；對台股電子權值股1/4開盤為最大壓力。</td></tr>
+      <tr><td>通訊服務</td><td class="pct down">-1.44%</td><td class="tag down">領跌</td><td>Meta/Alphabet獲利了結、AI投資回報疑慮續燒；全年約-5.2%為全年最弱類股。</td></tr>
+      <tr><td>非必需消費</td><td class="pct down">-0.85%</td><td class="tag down">領跌</td><td>Amazon/Tesla拉回、消費者支出預期保守、全年跑輸大盤。</td></tr>
+      <tr><td>必需消費</td><td class="pct up">+0.08%</td><td class="tag up">領漲</td><td>Walmart/Costco等防禦性個股獲買盤支撐、全年約+15.5%表現穩健。</td></tr>
+      <tr><td>能源</td><td class="pct up">+0.31%</td><td class="tag up">領漲</td><td>伊朗地緣升溫+WTI油價跳升+FCX+12.53%；2026全年約+40.4%為類股漲幅王、XLE為年度最強ETF。</td></tr>
+      <tr><td>金融</td><td class="pct down">-0.98%</td><td class="tag down">領跌</td><td>封關日回吐、公債殖利率攀升衝擊、銀行業獲利預期下修；2027年1月為大型銀行財報季起點。</td></tr>
+      <tr><td>醫療保健</td><td class="pct down">-0.75%</td><td class="tag down">領跌</td><td>封關日隨大盤回檔、全年約+16.2%為第二強類股；防禦性特質延續至2027年。</td></tr>
+      <tr><td>工業</td><td class="pct down">-1.48%</td><td class="tag down">領跌</td><td>封關日跌幅最深類股、國防/運輸/建設等次類股全面承壓；伊朗地緣升溫雖利多國防、但大盤整體risk-off下仍未獲買盤。</td></tr>
+      <tr><td>原物料</td><td class="pct up">+0.05%</td><td class="tag up">領漲</td><td>FCX等金屬股+12.53%為能源外另一亮點、稀土與關鍵礦物題材受美中科技戰與出口管制帶動。</td></tr>
+      <tr><td>不動產</td><td class="pct down">-1.45%</td><td class="tag down">領跌</td><td>封關日10年期公債殖利率攀升5.21%衝擊REITs評價、利率敏感族群承壓。</td></tr>
+      <tr><td>公用事業</td><td class="pct down">-0.60%</td><td class="tag down">領跌</td><td>封關日隨大盤回檔、公債殖利率上升衝擊利率敏感類股、AI資料中心供電題材全年為長線支撐。</td></tr>
+    </tbody>
+  </table>
+  <ul class="law-list">
+    <li>封關日板塊輪動：僅能源、必需消費、原物料3類股收紅（防禦性＋地緣受惠），其餘8類股全跌呈典型年底risk-off；工業-1.48%/不動產-1.45%/通訊服務-1.44%為跌幅前三。全年類股王為能源（+40.4%），最弱為通訊服務（約-5%）。</li>
+    <li>資訊科技/半導體板塊對台股電子權值股連動研判：SOX費半12/31-1.94%、Blackwell對中出口管制1/1正式生效、Nvidia-2.46%/Micron-2% 三大利空疊加，為台股1/4開盤最大壓力來源；但台積電ADR僅-0.67%相對抗跌、且維持4.4%溢價，顯示市場對代工供應鏈基本面仍相對樂觀；1/14台積電法說會為中期多空最大觀察點。</li>
+    <li>費半SOX全年約+4%相對S&amp;P 500 +6.14%落後、且Q4跌幅明顯為2026下半年科技股評價修正主軸；2027年AI投資將從「成長題材」轉向「獲利驗證」階段，投信預期AI與半導體仍為產業成長主軸但波動加劇。</li>
+  </ul>
+
+  <!-- ============ 五、日本（參考） ============ -->
+  <h2>五、日本（參考）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>日股元旦連假休市（12/31-1/4連休5日）、1/5恢復交易</td><td class="src"><a class="src-link" href="https://uanalyze.com.tw/articles/6162565708">U Analyze</a></td><td>日股自12/31至1/4休市、1/5（週一）為2027年首個交易日；大納会12/30收61,060.46（+304.65/+0.50%）歲末首度突破6萬點、全年+21.3%連續兩年刷新紀錄。</td></tr>
+      <tr><td class="time">全日</td><td>USD/JPY逼近162關卡、BOJ 1月升息機率達85%</td><td class="src"><a class="src-link" href="https://uanalyze.com.tw/articles/6162565708">U Analyze</a></td><td>USD/JPY續於162關卡附近震盪、逼近日本干預敏感區；BOJ政策利率現為1.5%（31年高）、1月升息機率85%、若升息至1.75%將再推升日圓；日圓快速升值為台股電子出口股潛在匯損風險。</td></tr>
+      <tr><td class="time">全日</td><td>村田1兆日圓擴產MLCC為台股被動元件長線驅動</td><td class="src"><a class="src-link" href="https://www.ctee.com.tw/news/20261217701260-430201">工商時報</a></td><td>村田5年投資1兆日圓（約67億美元）擴產MLCC為高階MLCC供需缺口續至2027Q3的主要外部驅動；台股國巨/華新科/禾伸堂為轉單與漲價受惠方。</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 六、香港（參考） ============ -->
+  <h2>六、香港（參考）</h2>
+  <table>
+    <thead><tr><th>時間</th><th>事件</th><th>來源</th><th>摘要</th></tr></thead>
+    <tbody>
+      <tr><td class="time">全日</td><td>港股元旦休市（1/1-1/2）、1/5恢復交易</td><td class="src"><a class="src-link" href="https://hk.investing.com/news/stock-market-news/article-1824552">Investing HK</a></td><td>港股12/31封關半日市收盤、1/1-1/4連休（1/1公眾假期+1/2-1/3週末+1/4補假）、1/5（週一）恢復交易為2027年首個交易日；恒指12/31收22,773.48（+49.67/+0.22%）、恒生科技3,528.55（+0.09%）。</td></tr>
+      <tr><td class="time">全日</td><td>恒指2026全年-11.15%、恒生科技-36.03%創2018年以來最大年跌幅</td><td class="src"><a class="src-link" href="https://hk.investing.com/news/stock-market-news/article-1824552">Investing HK</a></td><td>港股2026收官：恒指全年-11.15%結束過去兩年連升勢頭、恒生科技-36.03%為2018年以來最大年跌幅；科網股深度回調、內銀與AI概念逆勢收升、大模型股智譜-19%/MINIMAX-11%為年度最大輸家。</td></tr>
+      <tr><td class="time">全日</td><td>北京稀土反制窗口期（1/5-1/15）為2027年首個政策觀察點</td><td class="src"><a class="src-link" href="https://en.cryptonomist.ch/2026/12/29/chip-export-controls/">Cryptonomist</a></td><td>北京外交部揚言對美國Blackwell對中出口管制反制、稀土管制擴大或對美企業制裁為觀察重點；香港A股市場可能率先反映情緒、對台股電子供應鏈亦有外溢影響。</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============ 七、跨市場連動分析 ============ -->
+  <h2>七、跨市場連動分析</h2>
+  <ul class="law-list">
+    <li><strong>美股→台股</strong>：美股封關連4黑＋SOX-1.94%+Blackwell對中管制1/1生效三大利空疊加，且台指期夜盤12/31晚跨日結算已大跌509點至38,366點，為1/4台股開紅盤最大壓力來源；惟台積電ADR僅-0.67%相對抗跌、且維持4.4%溢價，為現貨止穩的正向訊號；關鍵觀察加權能否守穩38,000整數關、台積電2,150能否反彈。</li>
+    <li><strong>匯率連動</strong>：新台幣12/31封關收33.088元為23年新低（全年貶4.99%）、利多台積電/鴻海/廣達/聯發科ADR折價收斂與出口電子股匯兌利益；USD/JPY逼近162關日銀干預敏感區+1月升息機率85%為日圓快速升值風險，一旦BOJ升息將牽動亞幣整體走勢、台幣回升空間有限。</li>
+    <li><strong>地緣政治與油價</strong>：伊朗地緣升溫、Brent原油單日+7.1%至$90.33、霍爾木茲海峽攻擊累計22艘船隻，利多台塑四寶/塑化族群與國防概念股、利空航運與電子出口成本；若霍爾木茲海峽進一步受阻、全球供應鏈風險將擴大為對整體風險資產不利。</li>
+    <li><strong>政策面</strong>：Blackwell對中出口管制1/1正式生效，北京稀土反制窗口（1/5-1/15）為最大觀察點；CES 2027（1/6-1/9）Nvidia/AMD/Intel/Samsung大秀為AI與半導體族群題材催化、台積電法說（1/14）與美國12月就業報告（1/8）為首週雙重總經與產業風向球。</li>
+  </ul>
+
+  <!-- ============ 八、今日總覽 ============ -->
+  <h2>八、今日總覽</h2>
+  <div class="overview">
+    <div class="mood">整體氛圍：利空</div>
+    <ul class="law-list">
+      <li><strong>台股關注重點1</strong>：1/4（週一）開紅盤關鍵觀察——台指期夜盤12/31晚跨日結算已大跌509點至38,366（較現貨收盤折價469點），現貨若向夜盤靠攏將考驗38,000整數關支撐；若守穩則反彈挑戰39,000、若跌破則下探37,500甚至37,208前波低。</li>
+      <li><strong>台股關注重點2</strong>：台積電2330能否反彈2,200元為大盤指標、聯發科2454能否挑戰3,800元新高、鴻海/廣達AI硬體是否補漲、被動元件三雄（國巨/華新科/禾伸堂）能否再起漲為1月輪動焦點；外資台指期淨空單10.29萬口為籌碼面隱憂、2026全年賣超3.5兆是否轉為1月回補動能為最大多空指標。</li>
+      <li><strong>台股關注重點3</strong>：首週雙大利多事件——台積電1/7發放股利1,815.2億元+聯發科1/7發放393.2億元合計超過2,200億元資金流入、CES 2027（1/6-1/9）Nvidia/AMD/Intel/Samsung發表與台廠合作亮點（MediaTek RTX Spark N1X/GIGABYTE AI TOP AERO）為題材催化。</li>
+      <li><strong>美股關注重點1</strong>：美股1/4（週一）開盤前觀察伊朗地緣是否進一步升溫、油價能否守穩$90為能源股多頭持續關鍵、Nvidia Blackwell管制生效後市場是否解讀為「利空出盡」或「新一輪制裁啟動」為決定性訊號。</li>
+      <li><strong>美股關注重點2</strong>：首週雙大總經事件——美國12月就業報告（1/8週五公布）為2027年首份關鍵數據、聯準會1月FOMC會議（1/27-1/28）為政策轉向觀察、市場對再升息擔憂升溫、10年期公債殖利率5.21%水位為評價面壓力。</li>
+      <li><strong>風險提示1</strong>：伊朗地緣政治風險升溫為最大不確定因素——川普12/31表態雖稱「沒有立即行動」但霍爾木茲海峽攻擊累計22艘船隻、英國撤館、若軍事行動啟動將引發全球風險資產拋售+油價飆升雙重衝擊。</li>
+      <li><strong>風險提示2</strong>：北京對Blackwell管制反制窗口（1/5-1/15）——稀土管制擴大或對美企業制裁將對台股電子供應鏈產生外溢影響；USD/JPY逼近162關日銀干預敏感區+1月升息機率85%為日圓快速升值風險、牽動亞幣與台股電子出口股匯損評價。</li>
+    </ul>
+  </div>
+
+  <footer class="brief-foot">
+    本簡報為資訊整理，非投資建議。「事實」與「市場預期／分析觀點」已於摘要中區分標示。<br>
+    自動產出於 2027/01/02 07:00（UTC+8）。
+  </footer>
+</body>
+</html>
